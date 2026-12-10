@@ -77,13 +77,18 @@ def publish(post_dir):
 
 
 if __name__ == '__main__':
+    check = {}
     for name, acc in CFG['accounts'].items():
         TOKEN = TOKENS[name]
         try:
             me = call(acc['ig_user_id'], {'fields': 'username'})
             print(f"token check: OK, can reach @{me.get('username')}")
+            check[name] = 'ok'
         except RuntimeError:
             print(f'token check: cannot reach {name}, update the META_TOKEN secret')
+            check[name] = 'cannot reach'
+    pathlib.Path('status').mkdir(exist_ok=True)
+    pathlib.Path('status/token-check.json').write_text(json.dumps({'checked_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'accounts': check}, indent=2) + '\n')
     failed = False
     for pj in sorted(pathlib.Path('posts').glob('*/publish.json')):
         d = pj.parent
