@@ -1,0 +1,15 @@
+{
+  "name": "leninbuilds-carousel-renderer",
+  "private": true,
+  "description": "Renders carousel slide specs to 1080x1350 PNGs",
+  "dependencies": {
+    "playwright": "*",
+    "@fontsource/plus-jakarta-sans": "*",
+    "@fontsource/inter": "*",
+    "@fontsource/noto-sans-tamil": "*",
+    "@fontsource/caveat": "*",
+    "@fontsource/jetbrains-mono": "*",
+    "@iconify-json/logos": "*",
+    "simple-icons": "*"
+  }
+}

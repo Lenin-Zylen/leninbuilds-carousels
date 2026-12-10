@@ -1,0 +1,13 @@
+{
+  "account": "buildwithlenin",
+  "format": "template demo",
+  "slides": [
+    {"type": "coverEquation", "title": "Claude + your PDFs = a ==personal tutor==", "sub": "Set it up in 3 steps, step by step.", "left": {"icon": "C", "color": "#d97757", "label": "Claude"}, "right": {"icon": "PDF", "color": "#17140f", "label": "Your notes"}, "note": "takes 5 minutes"},
+    {"type": "step", "num": "1", "title": "Create a Project", "body": "Name it after the subject, like **\"Physics Grade 12\"**.", "note": "click New project",
+     "screen": {"type": "list", "title": "claude.ai/projects", "rows": ["New project", "Name: Physics Grade 12", "Add your class notes as files"]}},
+    {"type": "compare", "title": "Why this beats plain ChatGPT", "old": "Generic answers that don't match **your syllabus**.", "new": "Answers taken from **your own notes**, with the page to check."},
+    {"type": "useCase", "label": "REAL USE CASE", "title": "Exam prep in one evening", "body": "A student uploaded 6 chapters and asked for **20 likely exam questions**.",
+     "screen": {"type": "chat", "title": "Claude", "messages": [{"from": "user", "text": "Quiz me on chapter 3, one question at a time."}, {"from": "ai", "text": "**Q1.** What happens to current when resistance doubles?"}]}},
+    {"type": "cta", "keyword": "TUTOR", "body": "and I'll DM you **the exact setup prompt**."}
+  ]
+}

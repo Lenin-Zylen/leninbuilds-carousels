@@ -1,0 +1,375 @@
+{
+  "account": "leninbuilds.ai",
+  "format": "progression list (teams)",
+  "topic": "30 things to install in Claude to get a 5-person AI team",
+  "slides": [
+    {
+      "type": "coverProgression",
+      "title": "30 add-ons that turn Claude into a ==5‑person team==",
+      "sub": "Design, research, content, office and build. No hiring needed.",
+      "items": [
+        {
+          "logo": "figma",
+          "label": "Design"
+        },
+        {
+          "logo": "notion-icon",
+          "label": "Research"
+        },
+        {
+          "si": "hubspot",
+          "label": "Content"
+        },
+        {
+          "logo": "google-gmail",
+          "label": "Office"
+        },
+        {
+          "logo": "github-icon",
+          "label": "Build"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Same Claude. ==Very different results.==",
+      "oldLabel": "Claude as one chat box",
+      "old": "You copy-paste between Claude, Gmail, Drive and Canva **all day**.",
+      "newLabel": "Claude with a team",
+      "new": "It reads your Drive, drafts in Gmail and designs in Canva **for you**."
+    },
+    {
+      "type": "team",
+      "num": "1",
+      "name": "Design team",
+      "body": "Posters, decks and UI **without a designer**.",
+      "items": [
+        {
+          "icon": "Cv",
+          "color": "#00a3b4",
+          "name": "Canva",
+          "what": "Create and export designs from chat",
+          "kind": "Connector"
+        },
+        {
+          "icon": "Fg",
+          "color": "#1e1e1e",
+          "name": "Figma",
+          "what": "Turn design files into **code**",
+          "kind": "Connector",
+          "logo": "figma"
+        },
+        {
+          "icon": "FD",
+          "color": "#d97757",
+          "name": "Frontend Design",
+          "what": "UIs that don't look AI-made",
+          "kind": "Plugin",
+          "logo": "claude-icon"
+        },
+        {
+          "icon": "Cd",
+          "color": "#c2410c",
+          "name": "Canvas Design",
+          "what": "Posters and art as PNG or PDF",
+          "kind": "Skill",
+          "logo": "claude-icon"
+        },
+        {
+          "icon": "Bg",
+          "color": "#7c3aed",
+          "name": "Brand Guidelines",
+          "what": "Brand template. Add **your colours**",
+          "kind": "Skill",
+          "logo": "claude-icon"
+        },
+        {
+          "icon": "Th",
+          "color": "#0f766e",
+          "name": "Theme Factory",
+          "what": "Ready themes for slides and docs",
+          "kind": "Skill",
+          "logo": "claude-icon"
+        }
+      ],
+      "prompt": "Make a launch poster for my **AI workshop** in Canva.",
+      "uses": "Canva connector",
+      "logo": "figma"
+    },
+    {
+      "type": "team",
+      "num": "2",
+      "name": "Research team",
+      "body": "Answers from **real sources**, not guesses.",
+      "items": [
+        {
+          "icon": "GD",
+          "color": "#1a73e8",
+          "name": "Google Drive",
+          "what": "Read and search your docs",
+          "kind": "Connector",
+          "logo": "google-drive"
+        },
+        {
+          "icon": "N",
+          "color": "#17140f",
+          "name": "Notion",
+          "what": "Search and update your wiki",
+          "kind": "Connector",
+          "logo": "notion-icon"
+        },
+        {
+          "icon": "Gr",
+          "color": "#4d7c0f",
+          "name": "Granola",
+          "what": "Ask about **past meetings**",
+          "kind": "Connector"
+        },
+        {
+          "icon": "Bx",
+          "color": "#0061d5",
+          "name": "Box",
+          "what": "Insights from company files",
+          "kind": "Connector",
+          "si": "box"
+        },
+        {
+          "icon": "At",
+          "color": "#0052cc",
+          "name": "Atlassian",
+          "what": "Search Confluence and Jira",
+          "kind": "Connector",
+          "logo": "atlassian"
+        },
+        {
+          "icon": "C7",
+          "color": "#059669",
+          "name": "Context7",
+          "what": "Up-to-date docs for any library",
+          "kind": "Plugin"
+        }
+      ],
+      "prompt": "Read my Drive folder \"Client notes\" and list **every open question**.",
+      "uses": "Google Drive",
+      "logo": "notion-icon"
+    },
+    {
+      "type": "team",
+      "num": "3",
+      "name": "Content team",
+      "body": "Slides, voice agents and comms, **faster**.",
+      "items": [
+        {
+          "icon": "PP",
+          "color": "#c43e1c",
+          "name": "PPTX",
+          "what": "PowerPoint decks, **built in**",
+          "kind": "Skill",
+          "logo": "claude-icon"
+        },
+        {
+          "icon": "Bf",
+          "color": "#6b4ef0",
+          "name": "Beautiful.ai",
+          "what": "Build and edit presentations",
+          "kind": "Connector"
+        },
+        {
+          "icon": "11",
+          "color": "#17140f",
+          "name": "ElevenLabs",
+          "what": "Manage your AI **voice agents**",
+          "kind": "Connector",
+          "logo": "elevenlabs-icon"
+        },
+        {
+          "icon": "Hs",
+          "color": "#ff7a59",
+          "name": "HubSpot",
+          "what": "**CRM context** for every answer",
+          "kind": "Connector",
+          "si": "hubspot"
+        },
+        {
+          "icon": "IC",
+          "color": "#9333ea",
+          "name": "Internal Comms",
+          "what": "Updates, newsletters, FAQs",
+          "kind": "Skill",
+          "logo": "claude-icon"
+        },
+        {
+          "icon": "GIF",
+          "color": "#4a154b",
+          "name": "Slack GIF Creator",
+          "what": "Custom GIFs for your team",
+          "kind": "Skill",
+          "logo": "slack-icon"
+        }
+      ],
+      "prompt": "Turn this blog post into a **10-slide deck** with speaker notes.",
+      "uses": "PPTX skill",
+      "si": "hubspot"
+    },
+    {
+      "type": "team",
+      "num": "4",
+      "name": "Office team",
+      "body": "Email, meetings and tasks, **handled**.",
+      "items": [
+        {
+          "icon": "Gm",
+          "color": "#d93025",
+          "name": "Gmail",
+          "what": "Draft replies, summarise threads",
+          "kind": "Connector",
+          "logo": "google-gmail"
+        },
+        {
+          "icon": "Cal",
+          "color": "#1a73e8",
+          "name": "Calendar",
+          "what": "Google Calendar: plan meetings",
+          "kind": "Connector",
+          "logo": "google-calendar"
+        },
+        {
+          "icon": "M",
+          "color": "#0078d4",
+          "name": "Microsoft 365",
+          "what": "Outlook, Teams, SharePoint",
+          "kind": "Connector",
+          "logo": "microsoft-icon"
+        },
+        {
+          "icon": "Sl",
+          "color": "#4a154b",
+          "name": "Slack",
+          "what": "Read and send team messages",
+          "kind": "Connector",
+          "logo": "slack-icon"
+        },
+        {
+          "icon": "As",
+          "color": "#f06a6a",
+          "name": "Asana",
+          "what": "Tasks, projects and goals",
+          "kind": "Connector",
+          "logo": "asana-icon"
+        },
+        {
+          "icon": "XL",
+          "color": "#107c41",
+          "name": "XLSX",
+          "what": "Excel sheets, **built in**",
+          "kind": "Skill",
+          "logo": "claude-icon"
+        }
+      ],
+      "prompt": "Find client emails I haven't answered this week and **draft replies**.",
+      "uses": "Gmail",
+      "logo": "google-gmail"
+    },
+    {
+      "type": "team",
+      "num": "5",
+      "name": "Build team",
+      "body": "Ship apps like a dev team. **Needs Claude Code.**",
+      "items": [
+        {
+          "icon": "GH",
+          "color": "#17140f",
+          "name": "GitHub",
+          "what": "Repos, issues and pull requests",
+          "kind": "Plugin",
+          "logo": "github-icon"
+        },
+        {
+          "icon": "Sb",
+          "color": "#3ecf8e",
+          "name": "Supabase",
+          "what": "Database, auth and storage",
+          "kind": "Plugin",
+          "logo": "supabase-icon"
+        },
+        {
+          "icon": "▲",
+          "color": "#000000",
+          "name": "Vercel",
+          "what": "**Deploy** web apps",
+          "kind": "Plugin",
+          "logo": "vercel-icon"
+        },
+        {
+          "icon": "CR",
+          "color": "#d97757",
+          "name": "Code Review",
+          "what": "Multi-agent **pull request** reviews",
+          "kind": "Plugin",
+          "logo": "claude-icon"
+        },
+        {
+          "icon": "Pw",
+          "color": "#2ead33",
+          "name": "Playwright",
+          "what": "Test your app in a browser",
+          "kind": "Plugin",
+          "logo": "playwright"
+        },
+        {
+          "icon": "SC",
+          "color": "#c2410c",
+          "name": "Skill Creator",
+          "what": "Build **your own** skills",
+          "kind": "Skill",
+          "logo": "claude-icon"
+        }
+      ],
+      "prompt": "Build a landing page, push it to GitHub and **deploy it on Vercel**.",
+      "uses": "GitHub + Vercel in Claude Code",
+      "logo": "github-icon"
+    },
+    {
+      "type": "useCase",
+      "label": "WHERE TO GET THEM",
+      "title": "Add them in 2 minutes",
+      "body": "Claude: **Settings → Plugins**, then Connectors or Skills tab\nClaude Code: type **/plugin**",
+      "screen": {
+        "type": "image",
+        "src": "my-claude-plugins.png",
+        "label": "My Claude · Settings → Plugins",
+        "fit": "contain",
+        "bg": "#262624"
+      }
+    },
+    {
+      "type": "cta",
+      "keyword": "TEAM",
+      "body": "and I'll DM you **my top 5 to install first + copy-paste prompts for every team**.",
+      "items": [
+        {
+          "logo": "figma"
+        },
+        {
+          "logo": "google-drive"
+        },
+        {
+          "logo": "notion-icon"
+        },
+        {
+          "logo": "google-gmail"
+        },
+        {
+          "logo": "slack-icon"
+        },
+        {
+          "logo": "github-icon"
+        },
+        {
+          "logo": "vercel-icon"
+        }
+      ]
+    }
+  ],
+  "caption": "Comment TEAM and I'll DM you my top 5 to install first + copy-paste prompts for every team 👇\n\nMost people use Claude as one chat window. Add these and it works like a 5-person team:\n\n🎨 Design: Canva, Figma, Frontend Design, Canvas Design, Brand Guidelines, Theme Factory\n🔎 Research: Google Drive, Notion, Granola, Box, Atlassian, Context7\n✍️ Content: PPTX, Beautiful.ai, ElevenLabs, HubSpot, Internal Comms, Slack GIF Creator\n🗂 Office: Gmail, Google Calendar, Microsoft 365, Slack, Asana, XLSX\n🛠 Build: GitHub, Supabase, Vercel, Code Review, Playwright, Skill Creator\n\nConnectors work in the Claude app. The 7 plugins are for Claude Code. Skills come from Anthropic's skills library (PPTX and XLSX are built in).\n\nSave this so you can set up your team this weekend.\n\nWhich team are you building first?\n\n#ClaudeAI #AITools #TamilAI #TamilTech #AIAgents"
+}

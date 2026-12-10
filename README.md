@@ -1,20 +1,69 @@
 # leninbuilds-carousels
 
-Public image hosting and the publishing workflow for @leninbuilds.ai Instagram carousels.
+Image hosting, renderer and auto-publishing for Lenin K's Instagram carousels on **@leninbuilds.ai** (Tamil/Tanglish) and **@buildwithlenin** (English).
 
-## How a post goes out
+**Golden rule:** nothing is posted until Lenin approves the preview. `publish.json` is only pushed after he says "post it".
 
-1. Slides are rendered (1080 x 1350 PNG) and pushed to `posts/<slug>/slide-01.png` …
-2. After Lenin approves the preview, `posts/<slug>/publish.json` is pushed:
+## For a new Claude chat: the whole flow
 
-```json
-{"account": "leninbuilds.ai", "approved": true, "caption": "..."}
-```
+1. **Attach this repo** with push access and clone it.
+2. **Research the topic.** Verify every tool, price and claim against an official source. The design rules and research playbook live in the "Lenin Builds Carousels" design system: https://claude.ai/artifact/2pHLsA1C2zzPnhRXsjfk93 (see its playbook.md).
+3. **Write a spec** (see `renderer/example-spec.json`) and render it:
+   ```bash
+   cd renderer && npm install
+   node render.js path/to/spec.json path/to/out
+   ```
+   This writes `slide-01.png` …, `preview.png` (all slides in a grid) and `caption.txt`. Look at every slide and fix any warnings.
+4. **Show Lenin `preview.png` and the caption.** Wait for "post it".
+5. **Publish:** copy the slides to `posts/<YYYY-MM-DD-slug>/` and add `publish.json`:
+   ```json
+   {"account": "leninbuilds.ai", "approved": true, "approved_by": "Lenin (in chat, <date time>)", "caption": "..."}
+   ```
+   `account` is `leninbuilds.ai` or `buildwithlenin`. Commit and push to `main`.
+6. **Confirm:** the GitHub Action posts it and commits `posts/<slug>/result.json` with `"status": "published"` and the Instagram `permalink`, or `"status": "error"` with the reason. Read it at
+   `https://raw.githubusercontent.com/Lenin-Zylen/leninbuilds-carousels/main/posts/<slug>/result.json`.
+   The bot commits results, so pull or rebase before your next push.
 
-3. The **Publish approved carousels** workflow posts it and commits `posts/<slug>/result.json` with the Instagram link (or the error).
+## Repo layout
 
-A post is published once: a folder that already has `result.json` is skipped. To retry a failed post, delete its `result.json` and run the workflow again.
+| Path | What |
+| --- | --- |
+| `posts/<slug>/` | Slides (`slide-01.png` …, 2 to 10 images, 1080 x 1350), `publish.json`, and the bot's `result.json` |
+| `renderer/` | `render.js` (spec to slides), `story.js` (slides to 1080 x 1920 story frames), example specs, `package.json` |
+| `assets/lenin-avatar.jpg` | Lenin's photo, used on every slide |
+| `config.json` | Instagram user ID and Facebook Page ID per account (not secret) |
+| `scripts/publish.py` | Publisher run by the Action |
+| `.github/workflows/publish.yml` | The Action. It runs on a push of any `posts/*/publish.json`, on setup changes, or manually |
+| `status/token-check.json` | Written on every run: whether the token can reach each account |
 
-## Secret
+## Spec cheat sheet
 
-`META_TOKEN`: Lenin's never-expiring long-lived Meta user token (the workflow looks up the leninbuilds.ai Page token from it) (Settings → Secrets and variables → Actions). It is never stored in files.
+Text markup: `==words==` gets the yellow highlighter, `**words**` bold, `*words*` the accent colour. The accent is orange for leninbuilds.ai and blue for buildwithlenin.
+
+Slide types: `coverProgression`, `coverPhoto`, `coverEquation`, `tool`, `team`, `beforeAfter`, `useCase`, `step`, `compare`, `cta`. See `renderer/example-spec.json` (9-slide "30 add-ons" post) and `renderer/demo-spec.json`. Tiles take `logo` (an Iconify `logos` icon name, e.g. `google-gmail`), `si` (a Simple Icons slug), `img` (a path), or `icon` + `color` (a monogram).
+
+What works, from the research:
+- 7 to 9 slides
+- a cover that shows the outcome
+- slide 2 as a second hook
+- proof on every slide: real logos, real screenshots
+- a comment keyword whose DM offer isn't already on the slides
+- one repeated layout
+
+Never fake screenshots.
+
+## Secret and token
+
+- `META_TOKEN` (Settings → Secrets and variables → Actions): Lenin's never-expiring long-lived Meta user token for app **Zylen Social** (2375098469694326). It covers both Pages and both Instagram accounts. The workflow looks up each Page token itself. It is never stored in files, and no chat needs it.
+- If `status/token-check.json` shows "cannot reach", renew it:
+  1. Graph API Explorer → app Zylen Social → **Generate Access Token** → **Edit settings**.
+  2. Tick all 3 businesses, both Pages and both Instagram accounts. Leave leninkarthi out.
+  3. Keep `instagram_content_publish` on.
+  4. Access Token Debugger → **Extend Access Token**.
+  5. Paste the new token into `META_TOKEN`.
+
+## Limits
+
+- The Instagram API can't add music or the "shared post" sticker to stories. Lenin adds those in the app.
+- `instagram_content_publish` is standard access, which works for accounts where Lenin has a role on the app.
+- Instagram allows up to 100 API posts per account per day.
