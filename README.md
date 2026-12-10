@@ -17,4 +17,4 @@ A post is published once: a folder that already has `result.json` is skipped. To
 
 ## Secret
 
-`IG_PAGE_TOKEN`: the never-expiring Page access token for the leninbuilds.ai Page (Settings → Secrets and variables → Actions). It is never stored in files.
+`META_TOKEN`: Lenin's never-expiring long-lived Meta user token (the workflow looks up the leninbuilds.ai Page token from it) (Settings → Secrets and variables → Actions). It is never stored in files.

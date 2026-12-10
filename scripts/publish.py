@@ -3,13 +3,30 @@
 
 For every posts/<slug>/publish.json that has "approved": true and no result.json yet:
 create a container per slide, a carousel container, publish, then write result.json.
-The Page token comes from the IG_PAGE_TOKEN secret and is never printed.
+The META_TOKEN secret holds Lenin's long-lived user token (or a Page token);
+the Page token is looked up at run time. Tokens are never printed.
 """
 import json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
 
 G = 'https://graph.facebook.com/v21.0/'
-TOKEN = os.environ['IG_PAGE_TOKEN']
 CFG = json.loads(pathlib.Path('config.json').read_text())
+SECRET = os.environ['META_TOKEN'].strip()
+
+
+def page_token(page_id):
+    """Swap a user token for the Page's token; if the secret already is a Page token, keep it."""
+    q = urllib.parse.urlencode({'fields': 'id,access_token', 'access_token': SECRET})
+    try:
+        pages = json.load(urllib.request.urlopen(G + 'me/accounts?' + q)).get('data', [])
+    except urllib.error.HTTPError:
+        return SECRET
+    for p in pages:
+        if p['id'] == page_id:
+            return p['access_token']
+    return SECRET
+
+
+TOKEN = page_token(CFG['accounts']['leninbuilds.ai']['page_id'])
 RAW = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/main"
 
 
@@ -71,7 +88,7 @@ if __name__ == '__main__':
             print(f"  published: {res['permalink']}")
         except Exception as e:
             failed = True
-            res = {'status': 'error', 'error': str(e).replace(TOKEN, '***')}
+            res = {'status': 'error', 'error': str(e).replace(TOKEN, '***').replace(SECRET, '***')}
             print(f"  ERROR: {res['error']}")
         (d / 'result.json').write_text(json.dumps(res, indent=2) + '\n')
     sys.exit(1 if failed else 0)
