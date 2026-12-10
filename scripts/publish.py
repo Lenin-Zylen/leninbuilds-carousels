@@ -74,6 +74,13 @@ def publish(post_dir):
 
 
 if __name__ == '__main__':
+    ig = CFG['accounts']['leninbuilds.ai']['ig_user_id']
+    try:
+        me = call(ig, {'fields': 'username'})
+        print(f"token check: OK, can reach @{me.get('username')}")
+    except RuntimeError as e:
+        print('token check: FAILED, update the META_TOKEN secret')
+        sys.exit(1)
     failed = False
     for pj in sorted(pathlib.Path('posts').glob('*/publish.json')):
         d = pj.parent
