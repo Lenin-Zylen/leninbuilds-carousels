@@ -24,6 +24,20 @@ Image hosting, renderer and auto-publishing for Lenin K's Instagram carousels on
    `https://raw.githubusercontent.com/Lenin-Zylen/leninbuilds-carousels/main/posts/<slug>/result.json`.
    The bot commits results, so pull or rebase before your next push.
 
+## When Lenin sends a reference post or reel
+
+1. **Analyse it:**
+   - the hook
+   - the format (list, steps, before/after…)
+   - the slide count
+   - the visual style
+   - the proof used
+   - the CTA keyword and its offer
+   - the engagement, if visible
+2. **Make our own version** for the right account, in our design system. Don't copy their design, wording or list. Verify every item at its source, and drop or replace anything that can't be verified.
+3. **Improve on it**, using the playbook: a stronger second hook, proof on every slide, and a DM offer the slides don't already give away.
+4. **Show the preview and caption, then wait for "post it".** No exceptions.
+
 ## Repo layout
 
 | Path | What |
