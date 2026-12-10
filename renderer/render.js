@@ -17,7 +17,8 @@ const ACCOUNTS = {
   'buildwithlenin': { handle: '@buildwithlenin', name: 'Lenin K', accent: '#2457ff', hi: '#ffd23f', tagline: 'AI agents, code and automation' },
 };
 const A = ACCOUNTS[spec.account] || ACCOUNTS['leninbuilds.ai'];
-const AVATAR = fs.existsSync(path.join(__dirname, 'assets/lenin-avatar.jpg')) ? 'data:image/jpeg;base64,' + fs.readFileSync(AVATAR_FILE).toString('base64') : null;
+const AVATAR_FILE = [path.join(__dirname, '../assets/lenin-avatar.jpg'), path.join(__dirname, 'assets/lenin-avatar.jpg')].find(f => fs.existsSync(f)) || '';
+const AVATAR = AVATAR_FILE ? 'data:image/jpeg;base64,' + fs.readFileSync(AVATAR_FILE).toString('base64') : null;
 
 const FS = path.join(__dirname, 'node_modules/@fontsource');
 // Fonts are embedded as data URIs: pages loaded with setContent can't read file:// URLs.
