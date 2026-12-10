@@ -1,0 +1,6 @@
+{
+  "account": "buildwithlenin",
+  "approved": true,
+  "approved_by": "Lenin (in chat, 10 Dec 2026 23:16 IST: 'create a carousel for buildwithlenin, full english and publish it')",
+  "caption": "Comment VIDEO and I'll DM you all 7 links + the install commands + my starter prompt 👇\n\nYou don't need Premiere to make videos anymore. These 7 free GitHub repos turn Claude into a video editor, from downloading footage to rendering the final cut:\n\n1. yt-dlp: grab footage from almost any site\n2. Whisper (OpenAI): speech to subtitles, offline\n3. Claude Code Video Toolkit: /video, script to render\n4. Remotion Agent Skills: videos written in React\n5. HyperFrames (HeyGen): edit or build videos from HTML\n6. OpenMontage: a full agentic video studio\n7. Awesome Claude Video Skills: 180+ more, security-graded\n\nMost of these run in Claude Code. Star counts as of December 2026. Check each license before commercial use (OpenMontage is AGPL).\n\nSave this for your next video.\n\nWhich one are you trying first?\n\n#ClaudeCode #AIVideo #VideoEditing #OpenSource #AIAgents"
+}

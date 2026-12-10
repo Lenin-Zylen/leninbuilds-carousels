@@ -1,0 +1,29 @@
+{
+  "account": "buildwithlenin",
+  "format": "progression list",
+  "topic": "7 free GitHub repos that turn Claude into a video editor",
+  "slides": [
+    {"type": "coverProgression", "title": "Turn Claude into a ==video editor==", "sub": "7 free GitHub repos, from simple to seriously powerful.",
+     "items": [{"icon": "yt", "color": "#e5352b"}, {"logo": "openai-icon"}, {"logo": "claude-icon"}, {"icon": "R", "color": "#0b84f3"}, {"icon": "HF", "color": "#17140f"}, {"icon": "OM", "color": "#6b4ef0"}, {"logo": "github-icon"}]},
+    {"type": "compare", "title": "Same video. ==Very different effort.==",
+     "oldLabel": "The old way", "old": "Hours cutting clips, typing captions and exporting **by hand**.",
+     "newLabel": "Claude + these repos", "new": "Describe the video. Claude downloads, transcribes, edits and **renders it**."},
+    {"type": "tool", "num": "1", "icon": "yt", "color": "#e5352b", "name": "yt-dlp", "chip": "★ 214k on GitHub", "body": "Pull any video or audio from **thousands of sites** as raw footage.",
+     "screen": {"type": "terminal", "title": "Terminal", "lines": ["$ yt-dlp \"https://youtu.be/…\"", "[download] 100% of 84.2MiB", "Saved: interview.mp4"]}},
+    {"type": "tool", "num": "2", "logo": "openai-icon", "name": "Whisper", "chip": "★ 112k · by OpenAI", "body": "Turn speech into **subtitles**. Free, and runs on your machine.",
+     "screen": {"type": "terminal", "title": "Terminal", "lines": ["$ whisper interview.mp4 --output_format srt", "Detected language: English", "Saved: interview.srt"]}},
+    {"type": "tool", "num": "3", "logo": "claude-icon", "name": "Claude Code Video Toolkit", "chip": "★ 2.4k · MIT", "body": "One **/video** command takes a project from script to final render.",
+     "screen": {"type": "chat", "title": "Claude Code", "messages": [{"from": "user", "text": "/video 60-second product demo from my notes"}, {"from": "ai", "text": "Script, voiceover, FFmpeg edit → **demo.mp4 rendered**"}]}},
+    {"type": "tool", "num": "4", "icon": "R", "color": "#0b84f3", "name": "Remotion Agent Skills", "chip": "★ 8.9k · official", "body": "Claude writes videos **in React**: titles, animations, charts.",
+     "screen": {"type": "terminal", "title": "Terminal", "lines": ["$ npx skills add remotion-dev/skills", "✓ Remotion skills added to Claude Code", "> \"Animate my sales chart, 15s, 1080p\""]}},
+    {"type": "tool", "num": "5", "icon": "HF", "color": "#17140f", "name": "HyperFrames", "chip": "★ 98k · by HeyGen", "body": "Edit your footage or build videos **from HTML**, rendered to MP4.",
+     "screen": {"type": "terminal", "title": "Terminal", "lines": ["$ npx skills add heygen-com/hyperframes", "✓ Skills added for Claude Code", "> \"Cut the pauses, add captions, export MP4\""]}},
+    {"type": "tool", "num": "6", "icon": "OM", "color": "#6b4ef0", "name": "OpenMontage", "chip": "★ 72k · open source", "body": "A full **AI video studio**: research, script, edit and compose, with your approval at each step.",
+     "screen": {"type": "list", "title": "OpenMontage pipeline", "rows": ["Research and script", "Scene plan and assets", "Edit and **compose the final video**"]}},
+    {"type": "tool", "num": "7", "logo": "github-icon", "name": "Awesome Claude Video Skills", "chip": "★ 1.7k · curated list", "body": "**180+ more** video skills for Claude Code, each security-graded.",
+     "screen": {"type": "list", "title": "awesome-claude-video-skills", "rows": ["Motion graphics and Lottie", "Product demo videos", "**Security grade** on every repo"]}},
+    {"type": "cta", "keyword": "VIDEO", "body": "and I'll DM you **all 7 links + the install commands + my starter prompt**.",
+     "items": [{"icon": "yt", "color": "#e5352b"}, {"logo": "openai-icon"}, {"logo": "claude-icon"}, {"icon": "R", "color": "#0b84f3"}, {"icon": "HF", "color": "#17140f"}, {"icon": "OM", "color": "#6b4ef0"}, {"logo": "github-icon"}]}
+  ],
+  "caption": "Comment VIDEO and I'll DM you all 7 links + the install commands + my starter prompt 👇\n\nYou don't need Premiere to make videos anymore. These 7 free GitHub repos turn Claude into a video editor, from downloading footage to rendering the final cut:\n\n1. yt-dlp: grab footage from almost any site\n2. Whisper (OpenAI): speech to subtitles, offline\n3. Claude Code Video Toolkit: /video, script to render\n4. Remotion Agent Skills: videos written in React\n5. HyperFrames (HeyGen): edit or build videos from HTML\n6. OpenMontage: a full agentic video studio\n7. Awesome Claude Video Skills: 180+ more, security-graded\n\nMost of these run in Claude Code. Star counts as of December 2026. Check each license before commercial use (OpenMontage is AGPL).\n\nSave this for your next video.\n\nWhich one are you trying first?\n\n#ClaudeCode #AIVideo #VideoEditing #OpenSource #AIAgents"
+}

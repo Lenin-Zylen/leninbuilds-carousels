@@ -13,12 +13,11 @@ const outDir = process.argv[3] || path.join(baseDir, 'out');
 fs.mkdirSync(outDir, { recursive: true });
 
 const ACCOUNTS = {
-  'leninbuilds.ai': { handle: '@leninbuilds.ai', name: 'Lenin K', accent: '#f0531c', hi: '#ffd23f' },
-  'buildwithlenin': { handle: '@buildwithlenin', name: 'Lenin K', accent: '#2457ff', hi: '#ffd23f' },
+  'leninbuilds.ai': { handle: '@leninbuilds.ai', name: 'Lenin K', accent: '#f0531c', hi: '#ffd23f', tagline: 'AI tools in Tamil' },
+  'buildwithlenin': { handle: '@buildwithlenin', name: 'Lenin K', accent: '#2457ff', hi: '#ffd23f', tagline: 'AI agents, code and automation' },
 };
 const A = ACCOUNTS[spec.account] || ACCOUNTS['leninbuilds.ai'];
-const AVATAR_FILE = [path.join(__dirname, '../assets/lenin-avatar.jpg'), path.join(__dirname, 'assets/lenin-avatar.jpg')].find(f => fs.existsSync(f)) || '';
-const AVATAR = AVATAR_FILE ? 'data:image/jpeg;base64,' + fs.readFileSync(AVATAR_FILE).toString('base64') : null;
+const AVATAR = fs.existsSync(path.join(__dirname, 'assets/lenin-avatar.jpg')) ? 'data:image/jpeg;base64,' + fs.readFileSync(AVATAR_FILE).toString('base64') : null;
 
 const FS = path.join(__dirname, 'node_modules/@fontsource');
 // Fonts are embedded as data URIs: pages loaded with setContent can't read file:// URLs.
@@ -221,7 +220,7 @@ const T = {
   cta: s => `<div class="body" style="align-items:stretch">
       ${s.items ? `<div style="display:grid;grid-template-columns:repeat(${s.items.length <= 7 ? s.items.length : 5},auto);justify-content:center;gap:18px;margin-top:64px">${s.items.map(t => tile(t, s.items.length <= 5 ? 140 : 104)).join('')}</div>` : ''}
       <div style="flex:1"></div>
-      ${AVATAR ? `<div style="display:flex;align-items:center;justify-content:center;gap:24px;margin-bottom:40px"><img src="${AVATAR}" style="width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid var(--card);box-shadow:0 10px 30px rgba(23,20,15,.15)"><div><div style="font:800 40px/1.1 Jakarta,sans-serif">${esc(A.name)}</div><div style="font:600 30px Inter;color:var(--ink2);margin-top:6px">${esc(A.handle)} · AI tools in Tamil</div></div></div>` : ''}
+      ${AVATAR ? `<div style="display:flex;align-items:center;justify-content:center;gap:24px;margin-bottom:40px"><img src="${AVATAR}" style="width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid var(--card);box-shadow:0 10px 30px rgba(23,20,15,.15)"><div><div style="font:800 40px/1.1 Jakarta,sans-serif">${esc(A.name)}</div><div style="font:600 30px Inter;color:var(--ink2);margin-top:6px">${esc(A.handle)} · ${esc(A.tagline)}</div></div></div>` : ''}
       <div style="font:700 48px Jakarta;text-align:center">Comment</div>
       <div class="kw" style="margin-top:20px">${esc(s.keyword)}</div>
       <div class="p" style="text-align:center;margin-top:36px;padding:0 40px">${md(s.body)}</div>
