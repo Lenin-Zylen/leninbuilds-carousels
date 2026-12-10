@@ -2,7 +2,7 @@
 
 Image hosting, renderer and auto-publishing for Lenin K's Instagram carousels on **@leninbuilds.ai** (Tamil/Tanglish) and **@buildwithlenin** (English).
 
-**Golden rule:** nothing is posted until Lenin approves the preview. `publish.json` is only pushed after he says "post it".
+**Golden rule:** nothing is posted until Lenin has seen the preview (`preview.png` + caption) **in the chat** and replied "post it" (or similar) to that preview. This applies even if his request already says "publish it": always show the preview first and wait. `publish.json` is only pushed after that approval.
 
 ## For a new Claude chat: the whole flow
 
