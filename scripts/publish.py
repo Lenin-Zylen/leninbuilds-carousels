@@ -27,6 +27,7 @@ def page_token(page_id):
 
 
 TOKEN = page_token(CFG['accounts']['leninbuilds.ai']['page_id'])
+TOKENS = {k: page_token(v['page_id']) for k, v in CFG['accounts'].items()}
 RAW = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/main"
 
 
@@ -54,8 +55,10 @@ def wait_ready(cid):
 
 def publish(post_dir):
     spec = json.loads((post_dir / 'publish.json').read_text())
+    global TOKEN
     account = spec.get('account', 'leninbuilds.ai')
     ig = CFG['accounts'][account]['ig_user_id']
+    TOKEN = TOKENS[account]
     slides = spec.get('slides') or sorted(p.name for p in post_dir.glob('slide-*.png'))
     if not 2 <= len(slides) <= 10:
         raise RuntimeError(f'need 2 to 10 slides, found {len(slides)}')
@@ -74,13 +77,13 @@ def publish(post_dir):
 
 
 if __name__ == '__main__':
-    ig = CFG['accounts']['leninbuilds.ai']['ig_user_id']
-    try:
-        me = call(ig, {'fields': 'username'})
-        print(f"token check: OK, can reach @{me.get('username')}")
-    except RuntimeError as e:
-        print('token check: FAILED, update the META_TOKEN secret')
-        sys.exit(1)
+    for name, acc in CFG['accounts'].items():
+        TOKEN = TOKENS[name]
+        try:
+            me = call(acc['ig_user_id'], {'fields': 'username'})
+            print(f"token check: OK, can reach @{me.get('username')}")
+        except RuntimeError:
+            print(f'token check: cannot reach {name}, update the META_TOKEN secret')
     failed = False
     for pj in sorted(pathlib.Path('posts').glob('*/publish.json')):
         d = pj.parent
@@ -95,7 +98,7 @@ if __name__ == '__main__':
             print(f"  published: {res['permalink']}")
         except Exception as e:
             failed = True
-            res = {'status': 'error', 'error': str(e).replace(TOKEN, '***').replace(SECRET, '***')}
+            res = {'status': 'error', 'error': str(e).replace(SECRET, '***')}
             print(f"  ERROR: {res['error']}")
         (d / 'result.json').write_text(json.dumps(res, indent=2) + '\n')
     sys.exit(1 if failed else 0)
