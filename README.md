@@ -34,6 +34,7 @@ Image hosting, renderer and auto-publishing for Lenin K's Instagram carousels on
    - the proof used
    - the CTA keyword and its offer
    - the engagement, if visible
+   For a video file, run `python3 tools/analyze_video.py reel.mp4` (install `faster-whisper` once per workspace). It saves the hook frames, one frame every 1.5 seconds and a timestamped transcript. Add `--lang ta` for Tamil.
 2. **Make our own version** for the right account, in our design system. Don't copy their design, wording or list. Verify every item at its source, and drop or replace anything that can't be verified.
 3. **Improve on it**, using the playbook: a stronger second hook, proof on every slide, and a DM offer the slides don't already give away.
 4. **Show the preview and caption, then wait for "post it".** No exceptions.
