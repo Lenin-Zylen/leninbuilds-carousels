@@ -85,6 +85,7 @@ em{font-style:normal;color:var(--accent)}
 .box.o{background:#efe9de}.box.n{background:var(--card);border:3px solid var(--ink)}
 .box h3{font:800 46px/1.1 Jakarta,sans-serif;display:flex;align-items:center;gap:16px}
 .box .p{font-size:44px}
+.src{flex:none;margin-top:22px;font:600 26px/1.3 Inter,sans-serif;color:#6f685c}
 .mark-x{color:var(--bad)}.mark-v{color:var(--good)}`;
 
 // ==hi== highlighter, **bold**, *accent*. Everything else escaped.
@@ -119,7 +120,7 @@ const screen = sc => {
   let inner = '';
   if (sc.type === 'chat') inner = (sc.messages || []).map(m => `<div class="msg ${m.from === 'user' ? 'u' : 'a'}">${md(m.text)}</div>`).join('');
   if (sc.type === 'terminal') inner = (sc.lines || []).map(l => `<div>${l.startsWith('$') ? `<span class="g">$</span>${esc(l.slice(1))}` : `<span class="d">${esc(l)}</span>`}</div>`).join('');
-  if (sc.type === 'list') inner = (sc.rows || []).map((r, k) => `<div class="row"><div class="k">${k + 1}</div><div>${md(r)}</div></div>`).join('');
+  if (sc.type === 'list') inner = (sc.rows || []).map((r, k) => { const o = typeof r === 'string' ? { text: r } : r; return `<div class="row"><div class="k">${k + 1}</div><div style="flex:1">${md(o.text)}</div>${(o.logos || []).length ? `<div style="display:flex;gap:10px;flex:none">${o.logos.map(t => tile(t, 56)).join('')}</div>` : ''}</div>`; }).join('');
   return `<div class="frame" style="margin-top:40px"><div class="bar"><i></i><i></i><i></i>${title}</div><div class="scr ${sc.type === 'terminal' ? 'term' : ''}">${inner}</div></div>`;
 };
 
@@ -152,10 +153,11 @@ const T = {
   coverEquation: s => `<div class="body" style="justify-content:center">
       <h1 style="font-size:96px">${md(s.title)}</h1>
       ${s.sub ? `<div class="sub" style="margin-top:28px">${md(s.sub)}</div>` : ''}
-      <div style="display:flex;align-items:center;gap:36px;margin-top:72px">
-        <div style="display:flex;flex-direction:column;align-items:center;gap:18px">${tile(s.left, 240)}<div style="font:700 32px Inter">${esc(s.left.label)}</div></div>
+      <div style="display:flex;align-items:center;gap:${s.result ? 18 : 36}px;margin-top:${s.result ? 110 : 72}px">
+        <div style="display:flex;flex-direction:column;align-items:center;gap:18px">${tile(s.left, s.result ? 220 : 240)}<div style="font:700 32px Inter">${esc(s.left.label)}</div></div>
         <div style="font:800 110px Jakarta;color:var(--ink2)">+</div>
-        <div style="display:flex;flex-direction:column;align-items:center;gap:18px">${tile(s.right, 240)}<div style="font:700 32px Inter">${esc(s.right.label)}</div></div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:18px">${tile(s.right, s.result ? 220 : 240)}<div style="font:700 32px Inter">${esc(s.right.label)}</div></div>
+        ${s.result ? `<div style="font:800 110px Jakarta;color:var(--ink2)">=</div><div style="display:flex;flex-direction:column;align-items:center;gap:18px">${tile(s.result, 220)}<div style="font:700 32px Inter;background:var(--hi);padding:2px 10px">${esc(s.result.label)}</div></div>` : ''}
       </div>
       ${s.note ? `<div class="note" style="margin-top:48px">${esc(s.note)}</div>` : ''}
     </div>`,
@@ -212,9 +214,10 @@ const T = {
   // Old way vs new way
   compare: s => `<div class="body">
       <h2 style="margin-top:44px;margin-bottom:44px">${md(s.title)}</h2>
+      ${s.body ? `<div class="p" style="margin-top:-20px;margin-bottom:24px">${md(s.body)}</div>` : ''}
       <div class="cmp">
-        <div class="box o"><h3><span class="mark-x">✕</span>${esc(s.oldLabel || 'Old way')}</h3><div class="p">${md(s.old)}</div></div>
-        <div class="box n"><h3><span class="mark-v">✓</span>${esc(s.newLabel || 'New way')}</h3><div class="p">${md(s.new)}</div></div>
+        <div class="box o"><h3><span class="${s.oldMark === '✓' ? 'mark-v' : 'mark-x'}">${esc(s.oldMark || '✕')}</span>${esc(s.oldLabel || 'Old way')}</h3><div class="p">${md(s.old)}</div></div>
+        <div class="box n"><h3><span class="${s.newMark === '✕' || s.newMark === '!' ? 'mark-x' : 'mark-v'}">${esc(s.newMark || '✓')}</span>${esc(s.newLabel || 'New way')}</h3><div class="p">${md(s.new)}</div></div>
       </div>
     </div>`,
   // Last slide: recap grid + comment keyword + what they get
@@ -241,7 +244,7 @@ const T = {
     const s = spec.slides[i];
     if (!T[s.type]) throw new Error(`Slide ${i + 1}: unknown type "${s.type}"`);
     const dark = s.type === 'coverPhoto';
-    const html = `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="s">${dark ? '' : top(i)}${T[s.type](s, i)}${dark ? '' : bot(i)}</div></body></html>`;
+    const html = `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="s">${dark ? '' : top(i)}${T[s.type](s, i)}${s.source ? `<div class="src">${esc(s.source)}</div>` : ''}${dark ? '' : bot(i)}</div></body></html>`;
     await page.setContent(html);
     await page.evaluate(() => document.fonts.ready);
     const over = await page.evaluate(() => {

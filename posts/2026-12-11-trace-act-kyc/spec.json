@@ -1,0 +1,181 @@
+{
+ "account": "buildwithlenin",
+ "format": "news explainer + steps",
+ "topic": "TRACE Act: KYC to download open-weight models",
+ "slides": [
+  {
+   "type": "coverEquation",
+   "title": "==$10K fine== for downloading Qwen without ID?",
+   "sub": "A proposed US bill. What's real + 3 things to do.",
+   "left": {
+    "logo": "qwen-icon",
+    "label": "Qwen"
+   },
+   "right": {
+    "icon": "ID",
+    "color": "#17140f",
+    "label": "Your ID"
+   },
+   "result": {
+    "icon": "✓",
+    "color": "#2457ff",
+    "label": "Download"
+   },
+   "note": "the TRACE Act, introduced 9 Dec"
+  },
+  {
+   "type": "compare",
+   "title": "No ID? ==No download.==",
+   "oldLabel": "Today",
+   "oldMark": "✓",
+   "old": "Download any open model. **No ID.**",
+   "newLabel": "If TRACE passes",
+   "newMark": "✕",
+   "new": "ID check to upload or download. **$10K fines for users, $50K for platforms.**",
+   "source": "Fines as reported by ComputeLeap and Crypto Briefing, Dec 2026",
+   "body": "A new bill would end anonymous downloads of covered open models."
+  },
+  {
+   "type": "useCase",
+   "label": "WHAT THE BILL SAYS",
+   "title": "Platforms check ==who downloads==",
+   "body": "Introduced 9 Dec by Reps. **Gottheimer (D) and Moolenaar (R)**.",
+   "screen": {
+    "type": "list",
+    "title": "The TRACE Act, as reported",
+    "rows": [
+     {
+      "text": "Hugging Face, GitHub **verify ID** to upload or download",
+      "logos": [
+       {
+        "logo": "hugging-face-icon"
+       },
+       {
+        "logo": "github-icon"
+       }
+      ]
+     },
+     {
+      "text": "Tied to **China, Iran, N. Korea** (DeepSeek, Qwen)",
+      "logos": [
+       {
+        "logo": "deepseek-icon"
+       },
+       {
+        "logo": "qwen-icon"
+       }
+      ]
+     },
+     "Plus anything over limits **Commerce sets**"
+    ]
+   },
+   "source": "Source: Semafor via Yahoo News, ComputeLeap, 9 to 10 Dec 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "HYPE CHECK",
+   "title": "It's a bill, ==not a law==",
+   "body": "As reported, checks happen **at download**. Nothing covers files you already have.",
+   "screen": {
+    "type": "list",
+    "title": "Where it stands, 11 Dec 2026",
+    "rows": [
+     "No published text, limits **not defined**",
+     "Needs House, Senate and a **signature**",
+     "Dies if not passed by **3 Jan 2027**"
+    ]
+   },
+   "source": "Source: Semafor via Yahoo News, ComputeLeap"
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "Save models you ==can run==",
+   "body": "Pick a quant that fits your VRAM. Grab it today.",
+   "note": "this one is 16.6 GB, fits a 24GB card",
+   "screen": {
+    "type": "terminal",
+    "title": "Terminal",
+    "lines": [
+     "$ pip install -U huggingface_hub",
+     "$ hf download unsloth/Qwen3.8-27B-GGUF \\",
+     "    --include \"*UD-Q4_K_M*\" --local-dir ./models",
+     "# one 16.6 GB file, runs offline after this"
+    ]
+   },
+   "source": "Repo: huggingface.co/unsloth/Qwen3.8-27B-GGUF (Apache-2.0)"
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Save the ==license== too",
+   "body": "Licenses change between versions. GLM-5.2 was MIT. GLM-5.3 makes **$10B+ companies** pass a security review to host it.",
+   "screen": {
+    "type": "list",
+    "title": "Save with every model",
+    "rows": [
+     "The weights (a quant you can run)",
+     "**LICENSE** + model card",
+     "SHA256 checksums from the repo"
+    ]
+   },
+   "source": "Source: The New Stack, GIGAZINE, Aug 2026"
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Point your app at ==localhost==",
+   "body": "llama.cpp, Ollama and vLLM all serve an **OpenAI-compatible API**. Change one URL, keep your code.",
+   "note": "a saved model never gets nerfed",
+   "screen": {
+    "type": "terminal",
+    "title": "Terminal",
+    "lines": [
+     "$ llama-server -m model.gguf --port 8080",
+     "# OpenAI-compatible API at localhost:8080/v1",
+     "> base_url = \"http://localhost:8080/v1\""
+    ]
+   },
+   "source": "Per the llama.cpp, Ollama and vLLM docs"
+  },
+  {
+   "type": "useCase",
+   "label": "SAVE THIS",
+   "title": "Your local-first ==checklist==",
+   "body": "Do these this week. Your stack stops depending on **one website**.",
+   "screen": {
+    "type": "list",
+    "title": "Before any ID wall",
+    "rows": [
+     "Download a quant that **fits your VRAM**",
+     "Keep **LICENSE**, model card, checksums",
+     "Switch **base_url** to localhost",
+     "Run it **offline once** to prove it works"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "keyword": "LOCAL",
+   "body": "and I'll DM you **my save-list by GPU size (8GB to 80GB) + a script to grab them**.",
+   "items": [
+    {
+     "logo": "hugging-face-icon"
+    },
+    {
+     "logo": "deepseek-icon"
+    },
+    {
+     "logo": "qwen-icon"
+    },
+    {
+     "logo": "kimi-icon"
+    },
+    {
+     "logo": "ollama"
+    }
+   ]
+  }
+ ],
+ "caption": "Comment LOCAL and I'll DM you my save-list by GPU size (8GB to 80GB) + a script to grab them 👇\n\nA bipartisan US bill introduced on 9 Dec, the TRACE Act, would make Hugging Face and GitHub check the ID of anyone who uploads or downloads covered open-weight models. Reported fines: up to $10K per user, $50K per platform.\n\nWhat's real:\n• It covers models tied to China, Iran and North Korea. DeepSeek and Qwen are the examples in the coverage\n• The Commerce Department would set size limits\n\nWhat's hype:\n• It's a bill, not a law. No published text, no defined limits, and it still needs the House, the Senate and a signature\n• This Congress ends on 3 Jan 2027, and bills that haven't passed by then die\n• As reported, the checks happen at download time, not on files you already have\n\nHugging Face and GitHub are US companies, so this could reach builders everywhere. How it would apply outside the US isn't clear yet.\n\nWhat I'd do this week:\n1. Save the models you can actually run\n2. Keep the license and model card with every model\n3. Build local-first: one base URL switch to llama.cpp, Ollama or vLLM\n\nNot legal advice. Sources: Semafor, ComputeLeap, Crypto Briefing, The New Stack.\n\nSave this, and send it to the friend whose whole stack runs on one API key.\n\nWhich open model would you save first?\n\n#OpenSourceAI #LocalLLM #HuggingFace #AIAgents #AIPolicy"
+}
