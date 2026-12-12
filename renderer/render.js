@@ -16,7 +16,7 @@ const ACCOUNTS = {
   'leninbuilds.ai': { handle: '@leninbuilds.ai', name: 'Lenin K', accent: '#f0531c', hi: '#ffd23f', tagline: 'AI tools in Tamil' },
   'buildwithlenin': { handle: '@buildwithlenin', name: 'Lenin K', accent: '#2457ff', hi: '#ffd23f', tagline: 'AI agents, code and automation' },
 };
-const A = ACCOUNTS[spec.account] || ACCOUNTS['leninbuilds.ai'];
+const A = { ...(ACCOUNTS[spec.account] || ACCOUNTS['leninbuilds.ai']), ...(spec.tagline ? { tagline: spec.tagline } : {}) };
 const AVATAR_FILE = [path.join(__dirname, '../assets/lenin-avatar.jpg'), path.join(__dirname, 'assets/lenin-avatar.jpg')].find(f => fs.existsSync(f)) || '';
 const AVATAR = AVATAR_FILE ? 'data:image/jpeg;base64,' + fs.readFileSync(AVATAR_FILE).toString('base64') : null;
 
@@ -129,7 +129,7 @@ const T = {
   coverProgression: s => {
     const n = s.items.length;
     const bars = s.items.map((t, k) => {
-      const h = 22 + (78 * k) / (n - 1);
+      const h = s.flat ? 70 : 22 + (78 * k) / (n - 1);
       const last = k === n - 1;
       return `<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:14px">
         ${tile(t, 74)}

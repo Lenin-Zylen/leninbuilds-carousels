@@ -1,0 +1,199 @@
+{
+ "account": "leninbuilds.ai",
+ "format": "use-case roundup (news)",
+ "topic": "New AI video tool year-end offer: what you can make free",
+ "slides": [
+  {
+   "type": "coverProgression",
+   "title": "Kling for 0 credits. ==What's the catch?==",
+   "sub": "A new tool. 8 video models, free plan. **No card.**",
+   "items": [
+    {
+     "icon": "8",
+     "color": "#8a8173",
+     "label": "Models"
+    },
+    {
+     "icon": "0",
+     "color": "#4a443a",
+     "label": "Credits"
+    },
+    {
+     "icon": "4K",
+     "color": "#17140f",
+     "label": "Max export"
+    },
+    {
+     "icon": "3m",
+     "color": "#f0531c",
+     "label": "Max length"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "8 video models. ==0 credits.==",
+   "oldLabel": "Usual AI video apps",
+   "oldMark": "✕",
+   "old": "Every clip burns credits. **Bad take = money gone.**",
+   "newLabel": "One new tool (name in DM)",
+   "newMark": "✓",
+   "new": "**Unlimited** on every model. Kling, MiniMax, LTX. **No card.**",
+   "source": "Source: the tool's pricing page, checked 12 Dec 2026",
+   "color": "#17140f"
+  },
+  {
+   "type": "tool",
+   "num": "1",
+   "icon": "UGC",
+   "color": "#17140f",
+   "name": "Shop reel",
+   "chip": "Creator-style video",
+   "body": "Your shop's reel from **one line**.",
+   "screen": {
+    "type": "chat",
+    "title": "Copy these prompts",
+    "messages": [
+     {
+      "from": "user",
+      "text": "/ugc reel for a Chennai filter coffee shop. Steam from a brass tumbler, morning rush, warm light."
+     },
+     {
+      "from": "user",
+      "text": "/ugc reel for a Jaipur jewellery shop. Bangles on a velvet tray, soft window light."
+     }
+    ]
+   },
+   "source": "Source: the tool's video page"
+  },
+  {
+   "type": "tool",
+   "num": "2",
+   "icon": "DEMO",
+   "color": "#17140f",
+   "name": "Product walkthrough",
+   "chip": "Show what you sell",
+   "body": "Slow, clean shots of **one product**.",
+   "screen": {
+    "type": "chat",
+    "title": "Copy these prompts",
+    "messages": [
+     {
+      "from": "user",
+      "text": "/demo silk saree shop. Slow pan across folded sarees, bright daylight."
+     },
+     {
+      "from": "user",
+      "text": "/demo home bakery. Slow push-in on a chocolate cake, knife cuts one slice."
+     }
+    ]
+   },
+   "source": "Source: the tool's video page"
+  },
+  {
+   "type": "tool",
+   "num": "3",
+   "icon": "LIP",
+   "color": "#5b21b6",
+   "name": "Talking head",
+   "chip": "Full lip sync",
+   "body": "A presenter who **says your line** on camera.",
+   "screen": {
+    "type": "chat",
+    "title": "Copy these prompts",
+    "messages": [
+     {
+      "from": "user",
+      "text": "/avatar shop owner at the counter says: \"New stock every Friday. Come early!\""
+     },
+     {
+      "from": "user",
+      "text": "/avatar gym trainer says: \"First class is free. Bring a friend.\""
+     }
+    ]
+   },
+   "source": "Source: the tool's video page"
+  },
+  {
+   "type": "tool",
+   "num": "4",
+   "icon": "DOC",
+   "color": "#0f766e",
+   "name": "3-minute story",
+   "chip": "Up to 10 scenes",
+   "body": "**/documentary**: up to 3 minutes, **one prompt**.",
+   "screen": {
+    "type": "chat",
+    "title": "Copy these prompts",
+    "messages": [
+     {
+      "from": "user",
+      "text": "/documentary 2 min story of Marina Beach, from sunrise fishermen to evening crowds."
+     },
+     {
+      "from": "user",
+      "text": "/documentary 90 second story of a 40-year-old tea stall, in 6 scenes."
+     }
+    ]
+   },
+   "source": "Source: the tool's video page"
+  },
+  {
+   "type": "useCase",
+   "label": "THE CATCH",
+   "title": "4 catches ==no one says==",
+   "body": "Free is real. **Check these first.**",
+   "screen": {
+    "type": "list",
+    "title": "Checked 12 Dec 2026",
+    "rows": [
+     "**Watermark**: not stated anywhere",
+     "**Paid ads use**: not stated. Check first",
+     "MiniMax H3 card: **no Hindi, no Tamil**",
+     "**No end date** posted. Could stop any day"
+    ]
+   },
+   "source": "Source: the tool's site, MiniMax H3 model card on Hugging Face"
+  },
+  {
+   "type": "useCase",
+   "label": "SEND THIS",
+   "title": "Know a ==shop owner?==",
+   "body": "Send them this. **Comment TOOL for the name.**",
+   "screen": {
+    "type": "list",
+    "title": "Your 4 videos",
+    "rows": [
+     "**/ugc** a reel for your shop",
+     "**/demo** one product, slow shots",
+     "**/avatar** your line, lip-synced",
+     "**/documentary** a 3-minute story"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "keyword": "TOOL",
+   "body": "and I'll DM you **the tool's name + link, and 20 copy-paste prompts**.",
+   "items": [
+    {
+     "icon": "K",
+     "color": "#17140f"
+    },
+    {
+     "logo": "minimax-icon"
+    },
+    {
+     "icon": "LTX",
+     "color": "#5b21b6"
+    },
+    {
+     "icon": "4K",
+     "color": "#f0531c"
+    }
+   ]
+  }
+ ],
+ "caption": "Kling, MiniMax and LTX for 0 credits on one new tool. No card. But there are 4 catches.\nComment TOOL and I'll DM you the name + link, plus 20 copy-paste shop-ad prompts 👇\n\nThis new AI tool is running a year-end offer. Its pricing page says every model is unlimited at 0 credits, and the free plan has 8 video models from Kling, MiniMax and LTX.\n\n4 things you can make this week:\n1. /ugc: a reel for your shop\n2. /demo: a product walkthrough\n3. /avatar: a talking head with lip sync\n4. /documentary: a story up to 3 minutes, across up to 10 scenes\n\nThe 4 catches:\n• Watermarks: not stated anywhere on their site\n• Using clips in paid ads: not stated either, so check first\n• The tool doesn't name its MiniMax version, and the MiniMax H3 model card lists 11 stable languages, with no Hindi or Tamil\n• No end date is posted, so the offer could stop any day\n\nKnow a shop owner? Send them this. It costs them nothing.\n\nComment TOOL for the link 👇 Which would you make first: a reel, a demo, an avatar or a story?\n\n#FreeAITools #AIForBusiness #KlingAI #AIVideo #leninbuilds",
+ "tagline": "Free AI tools, explained"
+}
