@@ -115,7 +115,7 @@ const bot = i => `<div class="bot"><div class="dots">${Array.from({ length: N },
 
 const screen = sc => {
   if (!sc) return '';
-  if (sc.type === 'image') return `<div class="img" style="margin-top:36px;${sc.fit === 'contain' ? `background:${sc.bg || '#1a1917'};display:flex;flex-direction:column;justify-content:center;padding-top:${sc.label ? 64 : 0}px` : ''}">${sc.label ? `<div class="lab">${esc(sc.label)}</div>` : ''}<img src="${img(sc.src)}" style="${sc.fit === 'contain' ? 'height:auto;object-fit:contain' : ''}"></div>`;
+  if (sc.type === 'image') return `<div class="img" style="margin-top:36px;${sc.fit === 'contain' ? `background:${sc.bg || '#1a1917'};display:flex;flex-direction:column;justify-content:center;padding-top:${sc.label ? 64 : 0}px` : ''}">${sc.label ? `<div class="lab">${esc(sc.label)}</div>` : ''}<img src="${img(sc.src)}" style="${sc.fit === 'contain' ? 'width:100%;height:100%;min-height:0;object-fit:contain;padding:20px' : ''}"></div>`;
   const title = sc.title ? `<span>${esc(sc.title)}</span>` : '';
   let inner = '';
   if (sc.type === 'chat') inner = (sc.messages || []).map(m => `<div class="msg ${m.from === 'user' ? 'u' : 'a'}">${md(m.text)}</div>`).join('');
@@ -137,20 +137,26 @@ const T = {
         <div style="font:700 ${t.label ? 26 : 24}px Inter;color:var(--ink2)">${esc(t.label || k + 1)}</div></div>`;
     }).join('');
     return `<div class="body">
-      ${s.tamil ? `<div class="ta" style="margin-top:40px">${md(s.tamil)}</div>` : '<div style="height:40px"></div>'}
+      ${s.tamil ? `<div class="ta" style="margin-top:40px">${md(s.tamil)}</div>` : s.pre ? `<div class="ta" style="margin-top:40px;font-family:Jakarta,sans-serif;font-size:40px">${md(s.pre)}</div>` : '<div style="height:40px"></div>'}
       <h1 style="margin-top:12px">${md(s.title)}</h1>
       ${s.sub ? `<div class="sub" style="margin-top:24px">${md(s.sub)}</div>` : ''}
       <div style="flex:1;min-height:0;display:flex;gap:14px;align-items:flex-end;margin-top:48px;border-bottom:3px solid var(--ink);padding:0 4px">${bars}</div>
     </div>`;
   },
   // Cover: full photo with headline (for prompt/result posts)
-  coverPhoto: s => `<div style="position:absolute;inset:0"><img src="${img(s.image)}" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;inset:0;background:linear-gradient(rgba(10,9,7,.72),rgba(10,9,7,0) 55%)"></div></div>
+  coverPhoto: s => s.align === 'bottom' ? `<div style="position:absolute;inset:0"><img src="${img(s.image)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos || 'center top'}"><div style="position:absolute;inset:0;background:linear-gradient(rgba(10,9,7,0) 38%,rgba(10,9,7,.88) 72%)"></div></div>
+    <div class="body" style="position:relative;color:#fff;justify-content:flex-end;padding-bottom:80px">
+      ${s.pre ? `<div class="ta" style="font-family:Jakarta,sans-serif;font-size:42px;color:var(--hi);margin-bottom:14px">${md(s.pre)}</div>` : ''}
+      <h1 style="color:#fff;font-size:${s.size || 104}px;line-height:1.12">${md(s.title).replace(/<mark>/g, '<mark style="background:var(--hi);color:#17140f">')}</h1>
+      ${s.sub ? `<div class="sub" style="margin-top:22px;color:#e9e3d6">${md(s.sub)}</div>` : ''}
+    </div>` : `<div style="position:absolute;inset:0"><img src="${img(s.image)}" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;inset:0;background:linear-gradient(rgba(10,9,7,.72),rgba(10,9,7,0) 55%)"></div></div>
     <div class="body" style="position:relative;color:#fff">
       ${s.tamil ? `<div class="ta" style="margin-top:56px;color:var(--hi)">${md(s.tamil)}</div>` : '<div style="height:56px"></div>'}
       <h1 style="margin-top:8px;color:#fff;font-size:120px">${md(s.title).replace(/<mark>/g, '<mark style="background:none;color:var(--hi)">')}</h1>
     </div>`,
   // Cover: "Tool + Famous thing = Result"
   coverEquation: s => `<div class="body" style="justify-content:center">
+      ${s.pre ? `<div class="ta" style="font-family:Jakarta,sans-serif;font-size:40px;margin-bottom:8px">${md(s.pre)}</div>` : ''}
       <h1 style="font-size:96px">${md(s.title)}</h1>
       ${s.sub ? `<div class="sub" style="margin-top:28px">${md(s.sub)}</div>` : ''}
       <div style="display:flex;align-items:center;gap:${s.result ? 18 : 36}px;margin-top:${s.result ? 110 : 72}px">

@@ -1,0 +1,141 @@
+{
+ "account": "leninbuilds.ai",
+ "format": "use-case roundup (news)",
+ "topic": "New AI video tool year-end offer: what you can make free",
+ "slides": [
+  {
+   "type": "coverPhoto",
+   "align": "bottom",
+   "pos": "center 10%",
+   "image": "../shots/lenin-hoodie.jpg",
+   "pre": "Free plan. No card.",
+   "title": "Stop paying for ==AI videos.==",
+   "sub": "Kling, MiniMax, LTX. 0 credits.",
+   "size": 140
+  },
+  {
+   "type": "useCase",
+   "label": "THE PROBLEM",
+   "title": "Every AI video is a ==gamble==",
+   "body": "You've lived this night. **Every retry costs you.**",
+   "screen": {
+    "type": "list",
+    "title": "A normal night with AI video",
+    "rows": [
+     "**10:00** Type the perfect prompt",
+     "**10:05** The hands look melted",
+     "**10:20** Retry. More credits gone",
+     "**11:00** Give up. Post a photo"
+    ]
+   }
+  },
+  {
+   "type": "useCase",
+   "label": "THEN THIS SHOWED UP",
+   "title": "8 video models. ==0 credits.==",
+   "body": "Their own pricing page. **Name in my DM.**",
+   "screen": {
+    "type": "image",
+    "src": "../shots/c_pricing.png",
+    "fit": "contain",
+    "bg": "#ffffff"
+   },
+   "source": "Screenshot: the tool's pricing page, 12 Dec 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "10:00, AGAIN",
+   "title": "One line. ==One video.==",
+   "body": "Type **/ugc**, **/demo** or **/avatar**, then your idea.",
+   "screen": {
+    "type": "image",
+    "src": "../shots/c_video_hero.png",
+    "fit": "contain",
+    "bg": "#ffffff"
+   },
+   "source": "Screenshot: the tool's video page"
+  },
+  {
+   "type": "useCase",
+   "label": "10:20, STILL RETRYING",
+   "title": "6 seconds to ==3 minutes==",
+   "body": "Retry as much as you want. **Still 0 credits.**",
+   "screen": {
+    "type": "image",
+    "src": "../shots/c_lengths.png",
+    "fit": "contain",
+    "bg": "#ffffff"
+   },
+   "source": "Screenshot: the tool's video page"
+  },
+  {
+   "type": "useCase",
+   "label": "11:00. POST THE VIDEO",
+   "title": "Copy these ==4 prompts==",
+   "body": "Swap in **your shop**. Keep the format.",
+   "screen": {
+    "type": "chat",
+    "title": "Paste one, hit generate",
+    "messages": [
+     {
+      "from": "user",
+      "text": "/ugc Chennai filter coffee shop. Steam from a brass tumbler, morning rush."
+     },
+     {
+      "from": "user",
+      "text": "/demo silk saree shop. Slow pan, gold border close-up."
+     },
+     {
+      "from": "user",
+      "text": "/avatar gym trainer says: \"First class is free.\""
+     },
+     {
+      "from": "user",
+      "text": "/documentary 90s story of a 40-year-old tea stall."
+     }
+    ]
+   }
+  },
+  {
+   "type": "useCase",
+   "label": "THE CATCH",
+   "title": "4 catches ==no one says==",
+   "body": "The night got cheaper. **Not risk-free.**",
+   "screen": {
+    "type": "list",
+    "title": "Checked 12 Dec 2026",
+    "rows": [
+     "**Watermark**: not stated anywhere",
+     "**Paid ads use**: not stated. Check first",
+     "MiniMax H3 card: **no Hindi, no Tamil**",
+     "**No end date** posted. Could stop any day"
+    ]
+   },
+   "source": "Source: the tool's site, MiniMax H3 model card on Hugging Face"
+  },
+  {
+   "type": "cta",
+   "keyword": "TOOL",
+   "body": "and I'll DM you **the tool's name + link and 20 prompts**. Tonight, 11:00 ends with a video.",
+   "items": [
+    {
+     "icon": "K",
+     "color": "#17140f"
+    },
+    {
+     "logo": "minimax-icon"
+    },
+    {
+     "icon": "LTX",
+     "color": "#5b21b6"
+    },
+    {
+     "icon": "4K",
+     "color": "#f0531c"
+    }
+   ]
+  }
+ ],
+ "caption": "Stop paying for AI videos.\nOne new tool gives you Kling, MiniMax and LTX for 0 credits. No card. But there are 4 catches.\nComment TOOL and I'll DM you the name + link, plus 20 copy-paste shop-ad prompts 👇\n\nThis new AI tool is running a year-end offer. Its pricing page says every model is unlimited at 0 credits, and the free plan has 8 video models from Kling, MiniMax and LTX.\n\n4 things you can make this week:\n1. /ugc: a reel for your shop\n2. /demo: a product walkthrough\n3. /avatar: a talking head with lip sync\n4. /documentary: a story up to 3 minutes, across up to 10 scenes\n\nThe 4 catches:\n• Watermarks: not stated anywhere on their site\n• Using clips in paid ads: not stated either, so check first\n• The tool doesn't name its MiniMax version, and the MiniMax H3 model card lists 11 stable languages, with no Hindi or Tamil\n• No end date is posted, so the offer could stop any day\n\nKnow a shop owner who's lived that night? Send them this. It costs them nothing.\n\nComment TOOL for the link 👇 What would you post at 11:00: a reel, a demo, an avatar or a story?\n\n#FreeAITools #AIForBusiness #KlingAI #AIVideo #leninbuilds",
+ "tagline": "Free AI tools, explained"
+}

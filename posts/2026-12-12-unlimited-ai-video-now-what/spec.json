@@ -1,0 +1,173 @@
+{
+ "account": "buildwithlenin",
+ "format": "step-by-step builder playbook",
+ "topic": "Use free unlimited Kling + MiniMax to build a reusable video prompt library",
+ "slides": [
+  {
+   "type": "coverPhoto",
+   "align": "bottom",
+   "pos": "center 10%",
+   "image": "../shots/lenin-hoodie.jpg",
+   "pre": "0 credits. Every model.",
+   "title": "Unlimited AI video. ==Now what?==",
+   "sub": "The 5-step test builders should run.",
+   "size": 140
+  },
+  {
+   "type": "useCase",
+   "label": "THE PROBLEM",
+   "title": "How free credits ==die==",
+   "body": "Unlimited sounds great. Then **this happens**.",
+   "screen": {
+    "type": "list",
+    "title": "The usual free window",
+    "rows": [
+     "**Day 1** \"Unlimited!\" 30 random clips",
+     "**Day 2** Post the funniest one",
+     "**Day 3** Bored. Back to work",
+     "**Then** it ends. Nothing saved"
+    ]
+   }
+  },
+  {
+   "type": "useCase",
+   "label": "THE WINDOW IS OPEN",
+   "title": "Every model. ==0 credits.==",
+   "body": "Straight from their FAQ. **No end date posted.**",
+   "screen": {
+    "type": "image",
+    "src": "../shots/c_faq.png",
+    "fit": "contain",
+    "bg": "#ffffff"
+   },
+   "source": "Screenshot: the tool's pricing FAQ, 12 Dec 2026"
+  },
+  {
+   "type": "step",
+   "num": "1",
+   "title": "A ==shot spec==, not a vibe",
+   "body": "Day 1, done right. **Specs, not random clips.**",
+   "screen": {
+    "type": "chat",
+    "title": "2 filled shot specs",
+    "messages": [
+     {
+      "from": "user",
+      "text": "Subject: barista pours milk into a glass. Camera: slow dolly in. Light: 7am window. Audio: steam hiss, no music."
+     },
+     {
+      "from": "user",
+      "text": "Subject: two friends argue over chess. Camera: handheld close-ups. Light: cafe at night. Audio: dialogue only."
+     }
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "num": "2",
+   "title": "Same spec, ==every model==",
+   "body": "Still Day 1. Score each clip 1 to 5. **5 = you'd ship it uncut.**",
+   "screen": {
+    "type": "image",
+    "src": "../shots/c_models_left.png",
+    "fit": "contain",
+    "bg": "#ffffff",
+    "label": "The models inside"
+   },
+   "source": "Screenshot: the tool's home page"
+  },
+  {
+   "type": "step",
+   "num": "3",
+   "title": "Test what ==usually breaks==",
+   "body": "Day 2. Skip the funny clip. **Hunt failures.**",
+   "screen": {
+    "type": "list",
+    "title": "copy these 4",
+    "rows": [
+     "Two people **talking**, cross-cut",
+     "A hand **writing** on paper",
+     "A shop sign with **readable text**",
+     "Fast **camera orbit** around a car"
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "num": "4",
+   "title": "Push ==length==",
+   "body": "**/documentary**, **/pitch**: up to **3 min, 10 scenes**.",
+   "note": "Day 3: the bored quit here, and models drift",
+   "screen": {
+    "type": "list",
+    "title": "check across scenes",
+    "rows": [
+     "Same **face and outfit**",
+     "Same **voice**",
+     "No jumps in **lighting**",
+     "MiniMax H3 card: **4 to 15s per clip**"
+    ]
+   },
+   "source": "Source: the tool's video page, MiniMax H3 model card"
+  },
+  {
+   "type": "step",
+   "num": "5",
+   "title": "Save winners as ==JSON==",
+   "body": "Then it ends. **This file doesn't.**",
+   "screen": {
+    "type": "terminal",
+    "title": "prompts/library.json (template)",
+    "lines": [
+     "{",
+     "  \"spec\":   \"<subject, camera, light, audio>\",",
+     "  \"prompt\": \"<exact text you used>\",",
+     "  \"model\":  \"<model + version>\",",
+     "  \"score\":  0,",
+     "  \"breaks\": \"<what failed>\"",
+     "}"
+    ]
+   }
+  },
+  {
+   "type": "useCase",
+   "label": "FINE PRINT",
+   "title": "Read before ==you ship==",
+   "body": "Checked **12 Dec 2026**. No end date posted.",
+   "screen": {
+    "type": "list",
+    "title": "Before you ship a clip",
+    "rows": [
+     "**Watermark, commercial use**: not stated",
+     "MiniMax H3 card: **2K, stereo audio**",
+     "Free: **8 video models**. Pro $39: **29**",
+     "The tool **doesn't name** its MiniMax version"
+    ]
+   },
+   "source": "Source: the tool's pricing page, MiniMax H3 model card on Hugging Face"
+  },
+  {
+   "type": "cta",
+   "keyword": "LINK",
+   "body": "and I'll DM you **the tool's name + link, 20 benchmark prompts and a scoring sheet**. Day 1 starts now.",
+   "items": [
+    {
+     "icon": "K",
+     "color": "#17140f"
+    },
+    {
+     "logo": "minimax-icon"
+    },
+    {
+     "icon": "LTX",
+     "color": "#5b21b6"
+    },
+    {
+     "icon": "{}",
+     "color": "#2457ff"
+    }
+   ]
+  }
+ ],
+ "caption": "Unlimited AI video. Now what? Most devs will waste it: Day 1, 30 random clips. Day 3, bored. Then it ends, and nothing's saved.\nKling vs MiniMax vs LTX on the same 20 prompts, for 0 credits on one new tool. Who cracks first?\nComment LINK and I'll DM you the tool's name + link, 20 benchmark prompts and a scoring sheet 👇\n\nThis new tool's year-end offer says every model is unlimited at 0 credits. Its site names Kling V3 Pro and LTX 2.5 Pro, and the free plan has 8 video models from Kling, MiniMax and LTX.\n\nMost people will spend it on 30 random clips. Free windows close. A tested prompt library stays.\n\nThe plan:\n1. Write shot specs: subject + action, camera, light, audio\n2. Run the same spec on Kling, MiniMax and LTX and score each clip 1 to 5\n3. Stress-test what usually breaks: dialogue, hands, readable text, fast camera moves\n4. Push length: /documentary and /pitch go up to 3 minutes across 10 scenes. Check that faces and voices stay the same\n5. Save the winners as JSON (spec, model, score), so you can reuse them on any API later\n\nFine print, checked 12 Dec:\n• No end date is posted\n• Their site doesn't say anything about watermarks or commercial use\n• The tool doesn't name its MiniMax version. Per its model card, MiniMax H3 makes 4 to 15 second clips at up to 2K\n• It's an ads platform first, and it reads your website\n\nSave this, and send it to the dev who's about to burn the free window on memes.\n\nComment LINK 👇 Your Day 1 guess: which model cracks first on readable text?\n\n#AIVideo #KlingAI #MiniMax #PromptEngineering #GenerativeAI"
+}
