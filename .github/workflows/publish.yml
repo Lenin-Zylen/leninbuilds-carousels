@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths: ['posts/*/publish.json', 'config.json', 'scripts/**', '.github/workflows/**']
   workflow_dispatch:
+  schedule:
+    - cron: '*/15 * * * *'   # checks for scheduled posts that are due (GitHub may run it a few minutes late)
 
 permissions:
   contents: write

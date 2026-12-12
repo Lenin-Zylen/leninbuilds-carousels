@@ -20,6 +20,8 @@ Image hosting, renderer and auto-publishing for Lenin K's Instagram carousels on
    {"account": "leninbuilds.ai", "approved": true, "approved_by": "Lenin (in chat, <date time>)", "caption": "..."}
    ```
    `account` is `leninbuilds.ai` or `buildwithlenin`. Commit and push to `main`.
+
+   **To schedule it**, add `"publish_at": "2026-12-14T19:00:00+05:30"` (IST if no offset is given). Only add it after Lenin has approved the preview *and* given the time. A cron job checks every 15 minutes and posts it once the time has passed, so it can go out up to about 15–20 minutes late. To cancel before it posts, set `"approved": false` or delete the folder.
 6. **Confirm:** the GitHub Action posts it and commits `posts/<slug>/result.json` with `"status": "published"` and the Instagram `permalink`, or `"status": "error"` with the reason. Read it at
    `https://raw.githubusercontent.com/Lenin-Zylen/leninbuilds-carousels/main/posts/<slug>/result.json`.
    The bot commits results, so pull or rebase before your next push.

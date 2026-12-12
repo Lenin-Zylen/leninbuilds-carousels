@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Publish approved carousels to Instagram. Runs in GitHub Actions.
 
-For every posts/<slug>/publish.json that has "approved": true and no result.json yet:
+For every posts/<slug>/publish.json that has "approved": true and no result.json yet
+(and, if it has "publish_at", only once that time has passed):
 create a container per slide, a carousel container, publish, then write result.json.
 The META_TOKEN secret holds Lenin's long-lived user token (or a Page token);
 the Page token is looked up at run time. Tokens are never printed.
 """
-import json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime, json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
 
 G = 'https://graph.facebook.com/v21.0/'
 CFG = json.loads(pathlib.Path('config.json').read_text())
@@ -53,6 +54,17 @@ def wait_ready(cid):
     raise RuntimeError(f'container {cid} not ready in time')
 
 
+def due(spec):
+    """True if the post has no publish_at, or its publish_at (ISO time with offset) has passed."""
+    at = spec.get('publish_at')
+    if not at:
+        return True
+    when = datetime.datetime.fromisoformat(at)
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=datetime.timezone(datetime.timedelta(hours=5, minutes=30)))  # IST
+    return datetime.datetime.now(datetime.timezone.utc) >= when
+
+
 def publish(post_dir):
     spec = json.loads((post_dir / 'publish.json').read_text())
     global TOKEN
@@ -87,15 +99,21 @@ if __name__ == '__main__':
         except RuntimeError:
             print(f'token check: cannot reach {name}, update the META_TOKEN secret')
             check[name] = 'cannot reach'
+    scheduled_run = os.environ.get('GITHUB_EVENT_NAME') == 'schedule'
     pathlib.Path('status').mkdir(exist_ok=True)
-    pathlib.Path('status/token-check.json').write_text(json.dumps({'checked_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'accounts': check}, indent=2) + '\n')
+    if not scheduled_run:  # avoid a commit every 15 minutes
+      pathlib.Path('status/token-check.json').write_text(json.dumps({'checked_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'accounts': check}, indent=2) + '\n')
     failed = False
     for pj in sorted(pathlib.Path('posts').glob('*/publish.json')):
         d = pj.parent
         if (d / 'result.json').exists():
             continue
-        if json.loads(pj.read_text()).get('approved') is not True:
+        spec = json.loads(pj.read_text())
+        if spec.get('approved') is not True:
             print(f'skip {d.name}: not approved')
+            continue
+        if not due(spec):
+            print(f"wait {d.name}: scheduled for {spec['publish_at']}")
             continue
         print(f'publishing {d.name}')
         try:
