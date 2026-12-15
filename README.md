@@ -14,6 +14,12 @@ Image hosting, renderer and auto-publishing for Lenin K's Instagram carousels on
    node render.js path/to/spec.json path/to/out
    ```
    This writes `slide-01.png` …, `preview.png` (all slides in a grid) and `caption.txt`. Look at every slide and fix any warnings.
+   If `npm install` pulls a Playwright whose browser isn't installed (cloud workspaces ship their own Chromium), point `require('playwright')` at the preinstalled one instead of running `playwright install`:
+   ```bash
+   G=$(cd / && node -e "console.log(require.resolve('playwright'))")
+   printf "const M=require('module'),o=M._resolveFilename;M._resolveFilename=function(r,...a){return r==='playwright'?'%s':o.call(this,r,...a)}\n" "$G" > /tmp/pw.js
+   node -r /tmp/pw.js render.js spec.json out
+   ```
 4. **Show Lenin `preview.png` and the caption.** Wait for "post it".
 5. **Publish:** copy the slides to `posts/<YYYY-MM-DD-slug>/` and add `publish.json`:
    ```json
@@ -68,6 +74,16 @@ What works, from the research:
 - one repeated layout
 
 Never fake screenshots.
+
+## Lessons from past posts
+
+- **Re-check launch facts on posting day.** News moves fast. On 14 Dec the Claude Duet post first said "join the waitlist" from 25 Nov press; Anthropic had lifted the waitlist on 10 Dec. Lenin's Play Store screenshot caught it. Check the official page (Anthropic: claude.com) and the app store "What's new" before writing access or pricing lines, and date every source line.
+- **Lenin's own screenshots are the best proof.** A store listing or in-app screen from his phone beats press quotes. Ask him for one (blur private details) when he has the app. Mock chats are allowed only with "Illustration" in the source line.
+- **"Poster" = at least 2 slides.** The publisher needs 2 to 10 images, so a one-image poster ships as cover + one value slide, or as a short 5–6 slide carousel.
+- **Fable review = score virality and reach separately.** Lenin's bar is 9.5. Tell him plainly when copy edits can't get there and why. Things that cap the score: stale news (over about a week), a product most viewers can't use (paid-only), no first-hand proof, a static post instead of a face reel, and a small account (@buildwithlenin about 50 followers).
+- **Recurring review catches:** a cover without eye contact (only `lenin-hoodie.jpg` looks at the camera), the same cover look on both accounts, slide 2 that is fine print instead of a re-hook, red ✕ on a product that isn't bad (use `oldMark: "1"`, `newMark: "2"`), orphan words and highlights split across lines, list rows clipped at the card edge (4 rows is safe), the proof slide too late (put it at slide 3), and absolutes like "nothing goes out without your yes".
+- **CTA keyword needs its DM asset first.** Write the guide as a Claude Doc, and have Lenin share it by link and set the comment-to-DM before or right after posting. Don't promise in the CTA anything the guide can't back up.
+- **Approval is per account.** "Post in buildwithlenin, its good !" approves that account only; the other account's version stays unposted. Post the two accounts' versions of one topic at least 24 hours apart.
 
 ## Secret and token
 
