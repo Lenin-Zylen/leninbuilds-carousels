@@ -1,0 +1,91 @@
+{
+ "account": "buildwithlenin",
+ "slides": [
+  {
+   "type": "coverPhoto",
+   "align": "bottom",
+   "pos": "center 30%",
+   "image": "/home/claude/leninbuilds-carousels/assets/lenin-laptop.jpg",
+   "pre": "Claude Duet · No waitlist now",
+   "title": "The agent ==prompts you.==",
+   "sub": "Opus 5.5. 6,000+ apps. Asks before it acts.",
+   "size": 140
+  },
+  {
+   "type": "useCase",
+   "label": "PROACTIVE AGENT",
+   "title": "It texts first. ==You approve.==",
+   "body": "No prompt needed. **It asks before it sends.**",
+   "screen": {
+    "type": "chat",
+    "title": "Claude Duet",
+    "messages": [
+     {
+      "from": "ai",
+      "text": "Morning. **3 things** need you today."
+     },
+     {
+      "from": "ai",
+      "text": "The client thread needs a reply today. **Want me to send one?**"
+     },
+     {
+      "from": "user",
+      "text": "Send."
+     },
+     {
+      "from": "ai",
+      "text": "Sent. **Two more** need you."
+     }
+    ]
+   },
+   "source": "Illustration. Features per Inc42, Digit · 25 Nov 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "DEC 10 UPDATE",
+   "title": "Waitlist ==is gone.==",
+   "body": "Out of preview since 10 Dec. **Paid plans get in now.**",
+   "screen": {
+    "type": "image",
+    "src": "shots/playstore.png",
+    "fit": "contain",
+    "bg": "#131314"
+   },
+   "source": "Screenshot: Google Play, 14 Dec 2026 · Anthropic, 10 Dec"
+  },
+  {
+   "type": "compare",
+   "title": "Chatbot vs ==proactive agent==",
+   "oldLabel": "Claude chat",
+   "oldMark": "1",
+   "old": "You prompt. It answers. Then it waits.",
+   "newLabel": "Claude Duet",
+   "newMark": "2",
+   "new": "Watches your connected apps (6,000+ supported), sends a morning brief, **asks before** sending, signing or deleting.",
+   "source": "Beebom, Inc42 · Nov 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "FINE PRINT",
+   "title": "Read before ==you install.==",
+   "body": "It can misread a thread or **misjudge urgency.**",
+   "screen": {
+    "type": "list",
+    "title": "Access, India",
+    "rows": [
+     "**Pro, Max, Ultra, Team:** open now",
+     "**Enterprise:** private beta on request",
+     "**Free plan:** no access",
+     "No extra fee. Uses your **plan limits**"
+    ]
+   },
+   "source": "Anthropic (claude.com), Digital Trends · 10–11 Dec 2026"
+  },
+  {
+   "type": "cta",
+   "keyword": "AGENT",
+   "body": "I'll DM my **1-page Duet checklist**: setup steps and **7 first jobs to test.**"
+  }
+ ],
+ "caption": "Most AI tools wait for your prompt. This one prompts you.\n\nClaude Duet came out of research preview on 10 Dec, and the waitlist is gone. If you're on Pro, Max, Ultra or Team, you can use it in India today on Android, iOS or the web. Enterprise can request a private beta. Free plans aren't included.\n\nIt watches your connected apps (6,000+ supported), sends a morning brief, flags what needs attention, and asks permission before it sends, signs or deletes anything. Runs on Claude Opus 5.5. No extra fee; it uses your plan's limits. It can misread a thread or misjudge urgency, so review what it does.\n\nWhat's the first job you'd hand an agent that pings you first? Comment AGENT for the checklist, and send this to the one dev on your team who lives in their inbox.\n\nDetails via Anthropic and Digital Trends, 10–11 Dec 2026.\n\n#ClaudeAI #ClaudeDuet #AIAgents #Anthropic #Automation"
+}
