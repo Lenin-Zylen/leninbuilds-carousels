@@ -1,0 +1,116 @@
+{
+ "account": "buildwithlenin",
+ "format": "fact-check + setup",
+ "topic": "Viral local-AI reel checked: Qwen3.8-Flash-Next on a 12GB GPU / Mac",
+ "slides": [
+  {
+   "type": "coverPhoto",
+   "align": "bottom",
+   "pos": "center top",
+   "image": "/home/claude/leninbuilds-carousels/assets/lenin-shirt.jpg",
+   "title": "Free AI on your PC, ==forever.==",
+   "sub": "I checked the viral claim. Real numbers inside.",
+   "size": 150
+  },
+  {
+   "type": "useCase",
+   "label": "WHAT IS THIS?",
+   "title": "Like ChatGPT. ==But yours.==",
+   "body": "A powerful free AI model from Alibaba that runs **on your own computer.**",
+   "screen": {
+    "type": "list",
+    "title": "What you get",
+    "rows": [
+     "**No monthly bill.** Download once, use free",
+     "**Works offline.** No internet needed",
+     "**Private.** Your chats never leave your PC",
+     "Free app, **one-click install**"
+    ]
+   },
+   "source": "Qwen3.8-Flash-Next (Alibaba) + a free open-source app · checked 16 Dec 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "HOW FAST?",
+   "title": "Faster than ==you can read==",
+   "body": "Most people read about **4 words a second.**",
+   "screen": {
+    "type": "list",
+    "title": "Words it writes per second",
+    "rows": [
+     "**Gaming PC:** 15 to 35 words",
+     "**Mac mini (32GB):** about 10 words",
+     "**You reading:** about 4 words"
+    ]
+   },
+   "source": "Tool's published tests: RTX 3060 12GB + 64GB RAM, M4 Mac mini 32GB · ~0.75 words per token"
+  },
+  {
+   "type": "useCase",
+   "label": "HOW DOES IT FIT?",
+   "title": "Think of ==a kitchen==",
+   "body": "The model is huge. It only uses **a small part of itself** for each word.",
+   "screen": {
+    "type": "list",
+    "title": "Where the AI keeps its things",
+    "rows": [
+     "**Counter (graphics card):** what it uses most",
+     "**Fridge (RAM):** everything else it needs",
+     "**Pantry (SSD):** a big lookup book"
+    ]
+   },
+   "source": "Simplified from the tool's \"How it works\" guide · Dec 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "IS IT SMART?",
+   "title": "Beats Claude ==at coding==",
+   "body": "Scored higher than **Claude Opus 4.6** on Alibaba's own coding tests.",
+   "screen": {
+    "type": "list",
+    "title": "Good to know",
+    "rows": [
+     "Great for **writing, coding, questions**",
+     "The free PC version is **a bit less sharp**",
+     "Newer paid AIs are **still ahead**"
+    ]
+   },
+   "source": "Qwen model card (company-reported), Aug 2026 · Opus 4.6 is an older Claude model"
+  },
+  {
+   "type": "compare",
+   "title": "The reel ==oversold it==",
+   "oldLabel": "The viral reel",
+   "oldMark": "1",
+   "old": "\"Your computer can run it.\" Fast even on a Mac mini.",
+   "newLabel": "The real tests",
+   "newMark": "2",
+   "new": "You need a **powerful computer.** A Mac mini runs it about **4x slower** than the reel said.",
+   "body": "**Send this to a friend about to buy a PC.**",
+   "source": "Mac mini: 14 tokens/s measured vs 56 claimed · tool's Mac guide, Dec 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "SAVE THIS",
+   "title": "Will ==your computer== run it?",
+   "body": "Check these **before you download.**",
+   "screen": {
+    "type": "list",
+    "title": "You need one of these",
+    "rows": [
+     "**PC:** gaming graphics card + **48GB+ RAM**",
+     "**Mac:** 32GB memory or more",
+     "**80GB** of free space",
+     "Normal 8 to 16GB laptops: **too small**"
+    ]
+   },
+   "source": "Tool's model guide (48GB RAM minimum, 64GB best; 66–76GB download) · 16 Dec 2026"
+  },
+  {
+   "type": "cta",
+   "keyword": "OFFLINE",
+   "body": "I'll DM you the **free app + link** and a **simple setup guide** for your computer."
+  }
+ ],
+ "caption": "Comment OFFLINE and I'll DM you the free app, the link, and a simple setup guide 👇\n\nA viral reel says you can now run AI like ChatGPT on your own computer. Free, offline, no monthly bill. I checked if it's true.\n\nThe good news:\n• It's real. A powerful free AI from Alibaba runs on your own PC or Mac\n• No subscription, no internet needed, your chats stay private\n• On a gaming PC it writes faster than you can read\n\nThe catch:\n• You need a strong computer: a gaming graphics card with 48GB+ RAM, or a Mac with 32GB+\n• It's an 80GB download\n• A Mac mini runs it about 4x slower than the reel claimed\n• Normal 8 to 16GB laptops can't run it\n\nSave this, and send it to the friend who's tired of paying for AI every month.\n\nWould you switch to a free AI on your own computer?\n\nSources: the app's GitHub tests and guides, Alibaba's model card. Checked 16 Dec 2026.\n\n#FreeAI #LocalAI #AITools #ChatGPT #OfflineAI"
+}
