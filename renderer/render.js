@@ -37,55 +37,56 @@ const fontCSS = [
 ].join('\n');
 
 const css = `${fontCSS}
+${spec.lang === 'ta' ? 'h1,h2{line-height:1.28!important}' : ''}
 :root{--paper:#f6f2ea;--card:#ffffff;--ink:#17140f;--ink2:#5c564c;--line:#e4ddcf;--hi:${A.hi};--accent:${A.accent};--good:#1f9d55;--bad:#d93a2b}
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:1080px;height:1350px;background:var(--paper);color:var(--ink);overflow:hidden;font-family:Inter,'Tamil',sans-serif}
 .s{width:1080px;height:1350px;padding:64px 80px 64px;display:flex;flex-direction:column;position:relative;overflow:hidden}
-.top{display:flex;justify-content:space-between;align-items:center;font:600 26px/1 Inter,sans-serif;color:var(--ink2);flex:none}
+.top{display:flex;justify-content:space-between;align-items:center;font:600 26px/1 Inter,Tamil,sans-serif;color:var(--ink2);flex:none}
 .top .who{display:flex;align-items:center;gap:14px}
-.av{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);font:800 20px/44px Jakarta,sans-serif;text-align:center}
+.av{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);font:800 20px/44px Jakarta,Tamil,sans-serif;text-align:center}
 .top .ct{font-family:Mono,monospace;font-size:24px;letter-spacing:1px}
 .bot{display:flex;justify-content:space-between;align-items:center;flex:none;margin-top:36px;height:72px}
 .dots{display:flex;gap:10px}.dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ink);width:36px;border-radius:6px}
 .next{width:72px;height:72px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
 .next svg{width:34px;height:34px}
 .body{flex:1;min-height:0;display:flex;flex-direction:column}
-h1{font:800 104px/1.0 Jakarta,sans-serif;letter-spacing:-.035em}
-h2{font:800 72px/1.04 Jakarta,sans-serif;letter-spacing:-.03em}
-.ta{font:800 46px/1.35 Tamil,Jakarta,sans-serif;color:var(--accent)}
-.sub{font:600 38px/1.35 Inter,sans-serif;color:var(--ink2)}
+h1{font:800 104px/1.0 Jakarta,Tamil,sans-serif;letter-spacing:-.035em}
+h2{font:800 72px/1.04 Jakarta,Tamil,sans-serif;letter-spacing:-.03em}
+.ta{font:800 46px/1.35 Tamil,Jakarta,Tamil,sans-serif;color:var(--accent)}
+.sub{font:600 38px/1.35 Inter,Tamil,sans-serif;color:var(--ink2)}
 .p{white-space:pre-line;font:500 40px/1.38 Inter,'Tamil',sans-serif;color:var(--ink)}
 .p b,.sub b{font-weight:700;color:var(--ink)}
 mark{background:linear-gradient(transparent 52%,var(--hi) 52%);color:inherit;padding:0 .08em}
 em{font-style:normal;color:var(--accent)}
-.tile{border-radius:26%;display:grid;place-items:center;color:#fff;font:800 1em/1 Jakarta,sans-serif;letter-spacing:-.03em;box-shadow:0 6px 16px rgba(23,20,15,.12);overflow:hidden;flex:none}
+.tile{border-radius:26%;display:grid;place-items:center;color:#fff;font:800 1em/1 Jakarta,Tamil,sans-serif;letter-spacing:-.03em;box-shadow:0 6px 16px rgba(23,20,15,.12);overflow:hidden;flex:none}
 .tile img{width:100%;height:100%;object-fit:cover}
-.chip{display:inline-flex;align-items:center;gap:12px;align-self:flex-start;border:2px solid var(--line);background:var(--card);border-radius:999px;padding:12px 26px;font:700 28px/1 Inter,sans-serif;color:var(--ink)}
+.chip{display:inline-flex;align-items:center;gap:12px;align-self:flex-start;border:2px solid var(--line);background:var(--card);border-radius:999px;padding:12px 26px;font:700 28px/1 Inter,Tamil,sans-serif;color:var(--ink)}
 .chip i{width:14px;height:14px;border-radius:50%;background:var(--good)}
 .frame{flex:1;min-height:0;background:var(--card);border:2px solid var(--line);border-radius:28px;box-shadow:0 24px 60px rgba(23,20,15,.10);overflow:hidden;display:flex;flex-direction:column}
-.bar{height:56px;flex:none;border-bottom:2px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 24px;font:600 22px Inter,sans-serif;color:var(--ink2)}
+.bar{height:56px;flex:none;border-bottom:2px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 24px;font:600 22px Inter,Tamil,sans-serif;color:var(--ink2)}
 .bar i{width:14px;height:14px;border-radius:50%;background:#e4ddcf}.bar span{margin-left:14px}
 .scr{flex:1;min-height:0;padding:40px 40px;display:flex;flex-direction:column;justify-content:center;gap:28px;overflow:hidden}
-.msg{max-width:86%;border-radius:26px;padding:24px 30px;font:500 34px/1.4 Inter,sans-serif}
+.msg{max-width:86%;border-radius:26px;padding:24px 30px;font:500 34px/1.4 Inter,Tamil,sans-serif}
 .msg.u{align-self:flex-end;background:var(--ink);color:#fff;border-bottom-right-radius:6px}
 .msg.a{align-self:flex-start;background:#f1ece2;color:var(--ink);border-bottom-left-radius:6px}
 .msg.a b{font-weight:700}
 .term{background:#14120e;color:#d8d2c4;font:600 30px/1.7 Mono,monospace}
 .term .g{color:#7ee2a8}.term .d{color:#b9b2a3}
-.row{display:flex;align-items:center;gap:24px;padding:26px 0;border-bottom:2px solid #f0ebe1;font:600 34px/1.3 Inter,sans-serif}
-.row:last-child{border:0}.row .k{width:56px;height:56px;border-radius:14px;background:#f1ece2;display:grid;place-items:center;font:800 28px Jakarta,sans-serif;color:var(--accent);flex:none}
+.row{display:flex;align-items:center;gap:24px;padding:26px 0;border-bottom:2px solid #f0ebe1;font:600 34px/1.3 Inter,Tamil,sans-serif}
+.row:last-child{border:0}.row .k{width:56px;height:56px;border-radius:14px;background:#f1ece2;display:grid;place-items:center;font:800 28px Jakarta,Tamil,sans-serif;color:var(--accent);flex:none}
 .img{flex:1;min-height:0;border-radius:24px;overflow:hidden;position:relative;background:#e9e3d6}
 .img img{width:100%;height:100%;object-fit:cover;display:block}
 .lab{position:absolute;left:20px;top:20px;background:var(--card);border-radius:999px;padding:10px 22px;font:700 26px Inter;color:var(--ink)}
-.pill{align-self:flex-start;background:var(--accent);color:#fff;border-radius:999px;padding:12px 28px;font:800 28px/1 Jakarta,sans-serif;letter-spacing:.04em}
+.pill{align-self:flex-start;background:var(--accent);color:#fff;border-radius:999px;padding:12px 28px;font:800 28px/1 Jakarta,Tamil,sans-serif;letter-spacing:.04em}
 .note{font:700 46px/1.1 Hand,cursive;color:var(--accent)}
-.kw{align-self:center;background:var(--ink);color:#fff;border-radius:28px;padding:30px 72px;font:800 120px/1 Jakarta,sans-serif;letter-spacing:-.02em}
+.kw{align-self:center;background:var(--ink);color:#fff;border-radius:28px;padding:30px 72px;font:800 120px/1 Jakarta,Tamil,sans-serif;letter-spacing:-.02em}
 .cmp{display:grid;grid-template-rows:auto auto;align-content:center;gap:28px;flex:1;min-height:0}
 .box{border-radius:28px;padding:48px 52px;display:flex;flex-direction:column;justify-content:center;gap:22px}
 .box.o{background:#efe9de}.box.n{background:var(--card);border:3px solid var(--ink)}
-.box h3{font:800 46px/1.1 Jakarta,sans-serif;display:flex;align-items:center;gap:16px}
+.box h3{font:800 46px/1.1 Jakarta,Tamil,sans-serif;display:flex;align-items:center;gap:16px}
 .box .p{font-size:44px}
-.src{flex:none;margin-top:22px;font:600 26px/1.3 Inter,sans-serif;color:#6f685c}
+.src{flex:none;margin-top:22px;font:600 26px/1.3 Inter,Tamil,sans-serif;color:#6f685c}
 .mark-x{color:var(--bad)}.mark-v{color:var(--good)}`;
 
 // ==hi== highlighter, **bold**, *accent*. Everything else escaped.
@@ -137,7 +138,7 @@ const T = {
         <div style="font:700 ${t.label ? 26 : 24}px Inter;color:var(--ink2)">${esc(t.label || k + 1)}</div></div>`;
     }).join('');
     return `<div class="body">
-      ${s.tamil ? `<div class="ta" style="margin-top:40px">${md(s.tamil)}</div>` : s.pre ? `<div class="ta" style="margin-top:40px;font-family:Jakarta,sans-serif;font-size:40px">${md(s.pre)}</div>` : '<div style="height:40px"></div>'}
+      ${s.tamil ? `<div class="ta" style="margin-top:40px">${md(s.tamil)}</div>` : s.pre ? `<div class="ta" style="margin-top:40px;font-family:Jakarta,Tamil,sans-serif;font-size:40px">${md(s.pre)}</div>` : '<div style="height:40px"></div>'}
       <h1 style="margin-top:12px">${md(s.title)}</h1>
       ${s.sub ? `<div class="sub" style="margin-top:24px">${md(s.sub)}</div>` : ''}
       <div style="flex:1;min-height:0;display:flex;gap:14px;align-items:flex-end;margin-top:48px;border-bottom:3px solid var(--ink);padding:0 4px">${bars}</div>
@@ -146,8 +147,8 @@ const T = {
   // Cover: full photo with headline (for prompt/result posts)
   coverPhoto: s => s.align === 'bottom' ? `<div style="position:absolute;inset:0"><img src="${img(s.image)}" style="width:100%;height:100%;object-fit:cover;object-position:${s.pos || 'center top'}"><div style="position:absolute;inset:0;background:linear-gradient(rgba(10,9,7,0) 38%,rgba(10,9,7,.88) 72%)"></div></div>
     <div class="body" style="position:relative;color:#fff;justify-content:flex-end;padding-bottom:80px">
-      ${s.pre ? `<div class="ta" style="font-family:Jakarta,sans-serif;font-size:42px;color:var(--hi);margin-bottom:14px">${md(s.pre)}</div>` : ''}
-      <h1 style="color:#fff;font-size:${s.size || 104}px;line-height:1.12">${md(s.title).replace(/<mark>/g, '<mark style="background:var(--hi);color:#17140f">')}</h1>
+      ${s.pre ? `<div class="ta" style="font-family:Jakarta,Tamil,sans-serif;font-size:42px;color:var(--hi);margin-bottom:14px">${md(s.pre)}</div>` : ''}
+      <h1 style="color:#fff;font-size:${s.size || 104}px;line-height:${spec.lang === 'ta' ? 1.32 : 1.12}">${md(s.title).replace(/<mark>/g, '<mark style="background:var(--hi);color:#17140f">')}</h1>
       ${s.sub ? `<div class="sub" style="margin-top:22px;color:#e9e3d6">${md(s.sub)}</div>` : ''}
     </div>` : `<div style="position:absolute;inset:0"><img src="${img(s.image)}" style="width:100%;height:100%;object-fit:cover"><div style="position:absolute;inset:0;background:linear-gradient(rgba(10,9,7,.72),rgba(10,9,7,0) 55%)"></div></div>
     <div class="body" style="position:relative;color:#fff">
@@ -156,7 +157,7 @@ const T = {
     </div>`,
   // Cover: "Tool + Famous thing = Result"
   coverEquation: s => `<div class="body" style="justify-content:center">
-      ${s.pre ? `<div class="ta" style="font-family:Jakarta,sans-serif;font-size:40px;margin-bottom:8px">${md(s.pre)}</div>` : ''}
+      ${s.pre ? `<div class="ta" style="font-family:Jakarta,Tamil,sans-serif;font-size:40px;margin-bottom:8px">${md(s.pre)}</div>` : ''}
       <h1 style="font-size:96px">${md(s.title)}</h1>
       ${s.sub ? `<div class="sub" style="margin-top:28px">${md(s.sub)}</div>` : ''}
       <div style="display:flex;align-items:center;gap:${s.result ? 18 : 36}px;margin-top:${s.result ? 110 : 72}px">
@@ -182,14 +183,14 @@ const T = {
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px">
         ${(s.items || []).map(it => `<div style="background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px 20px;display:flex;gap:16px;align-items:center;min-width:0">
           ${tile(it, 64)}
-          <div style="min-width:0;flex:1"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><div style="font:800 27px/1.1 Jakarta,sans-serif;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(it.name)}</div><div style="flex:none;font:700 17px/1 Mono,monospace;letter-spacing:.05em;color:${it.kind === 'Skill' ? 'var(--accent)' : it.kind === 'Plugin' ? '#2457ff' : 'var(--good)'};background:${it.kind === 'Skill' ? 'color-mix(in srgb,var(--accent) 12%,#fff)' : it.kind === 'Plugin' ? '#e8eeff' : '#e6f5ec'};border-radius:999px;padding:6px 10px">${esc((it.kind || '').toUpperCase())}</div></div>
-          <div style="font:500 23px/1.3 Inter,sans-serif;color:var(--ink2);margin-top:6px">${md(it.what)}</div></div>
+          <div style="min-width:0;flex:1"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><div style="font:800 27px/1.1 Jakarta,Tamil,sans-serif;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(it.name)}</div><div style="flex:none;font:700 17px/1 Mono,monospace;letter-spacing:.05em;color:${it.kind === 'Skill' ? 'var(--accent)' : it.kind === 'Plugin' ? '#2457ff' : 'var(--good)'};background:${it.kind === 'Skill' ? 'color-mix(in srgb,var(--accent) 12%,#fff)' : it.kind === 'Plugin' ? '#e8eeff' : '#e6f5ec'};border-radius:999px;padding:6px 10px">${esc((it.kind || '').toUpperCase())}</div></div>
+          <div style="font:500 23px/1.3 Inter,Tamil,sans-serif;color:var(--ink2);margin-top:6px">${md(it.what)}</div></div>
         </div>`).join('')}
       </div>
       ${s.prompt ? `<div style="flex:1;min-height:0;margin-top:24px;background:var(--ink);border-radius:26px;padding:26px 30px;display:flex;flex-direction:column;justify-content:center;gap:14px;color:#fff">
         <div style="display:flex;align-items:center;gap:12px;font:700 22px Mono,monospace;letter-spacing:.08em;color:var(--hi)">${logoSvg('claude-icon') ? `<span style="width:30px;height:30px;display:inline-grid;place-items:center">${logoSvg('claude-icon').replace('62%','100%').replace('62%','100%')}</span>` : ''}TRY THIS PROMPT</div>
-        <div style="font:600 31px/1.35 Inter,sans-serif">“${md(s.prompt)}”</div>
-        ${s.uses ? `<div style="font:600 23px Inter,sans-serif;color:#b9b2a3">Uses: ${esc(s.uses)}</div>` : ''}
+        <div style="font:600 31px/1.35 Inter,Tamil,sans-serif">“${md(s.prompt)}”</div>
+        ${s.uses ? `<div style="font:600 23px Inter,Tamil,sans-serif;color:#b9b2a3">Uses: ${esc(s.uses)}</div>` : ''}
       </div>` : ''}
     </div>`,
   // Before / after pair, prompt gated behind comment
@@ -230,7 +231,7 @@ const T = {
   cta: s => `<div class="body" style="align-items:stretch">
       ${s.items ? `<div style="display:grid;grid-template-columns:repeat(${s.items.length <= 7 ? s.items.length : 5},auto);justify-content:center;gap:18px;margin-top:64px">${s.items.map(t => tile(t, s.items.length <= 5 ? 140 : 104)).join('')}</div>` : ''}
       <div style="flex:1"></div>
-      ${AVATAR ? `<div style="display:flex;align-items:center;justify-content:center;gap:24px;margin-bottom:40px"><img src="${AVATAR}" style="width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid var(--card);box-shadow:0 10px 30px rgba(23,20,15,.15)"><div><div style="font:800 40px/1.1 Jakarta,sans-serif">${esc(A.name)}</div><div style="font:600 30px Inter;color:var(--ink2);margin-top:6px">${esc(A.handle)} · ${esc(A.tagline)}</div></div></div>` : ''}
+      ${AVATAR ? `<div style="display:flex;align-items:center;justify-content:center;gap:24px;margin-bottom:40px"><img src="${AVATAR}" style="width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid var(--card);box-shadow:0 10px 30px rgba(23,20,15,.15)"><div><div style="font:800 40px/1.1 Jakarta,Tamil,sans-serif">${esc(A.name)}</div><div style="font:600 30px Inter;color:var(--ink2);margin-top:6px">${esc(A.handle)} · ${esc(A.tagline)}</div></div></div>` : ''}
       <div style="font:700 48px Jakarta;text-align:center">Comment</div>
       <div class="kw" style="margin-top:20px">${esc(s.keyword)}</div>
       <div class="p" style="text-align:center;margin-top:36px;padding:0 40px">${md(s.body)}</div>

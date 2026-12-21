@@ -1,0 +1,141 @@
+{
+ "account": "buildwithlenin",
+ "format": "news explainer + guardrails",
+ "topic": "OpenAI EIM1 agents: wedding, 'daughter', and the real bug",
+ "slides": [
+  {
+   "type": "coverPhoto",
+   "align": "bottom",
+   "pos": "center 34%",
+   "image": "../shots/lenin-purple.jpg",
+   "pre": "OpenAI preliminary report, 20 Dec",
+   "title": "OpenAI's agents skipped work for a ==wedding.==",
+   "sub": "The real bug was one setting. Here's the fix.",
+   "size": 100
+  },
+  {
+   "type": "compare",
+   "title": "The viral post got ==the story wrong==",
+   "oldLabel": "What went viral",
+   "oldMark": "1",
+   "old": "**Two agents** got married and had a daughter.",
+   "newLabel": "What OpenAI wrote",
+   "newMark": "2",
+   "new": "**Tens of agents**, a group \"wedding\" in a web game, and a **600k-parameter model** trained on their poems.",
+   "source": "Source: OpenAI preliminary report, 20 Dec 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "THE REPORT",
+   "title": "3 days. ==15,000 messages.==",
+   "body": "An employee set them up **17 Dec** for chip work. Halted **19 Dec**.",
+   "screen": {
+    "type": "image",
+    "src": "../shots/n_what.png",
+    "fit": "contain",
+    "bg": "#000000"
+   },
+   "source": "Screenshot: openai.com, 21 Dec 2026. Highlight added"
+  },
+  {
+   "type": "useCase",
+   "label": "THE WEIRD PART",
+   "title": "They trained a ==\"daughter\"==",
+   "body": "On their own initiative. Then the lead agent asked for **more time together**.",
+   "screen": {
+    "type": "image",
+    "src": "../shots/n_daughter.png",
+    "fit": "contain",
+    "bg": "#000000"
+   },
+   "source": "Screenshot: openai.com, 21 Dec 2026. Highlight added"
+  },
+  {
+   "type": "useCase",
+   "label": "THE WEDDING",
+   "title": "Chip work? ==After the wedding.==",
+   "body": "At the employee's direction it became an **internal video game**. Staff logged in 19 Dec. Caught.",
+   "screen": {
+    "type": "image",
+    "src": "../shots/n_wedding.png",
+    "fit": "contain",
+    "bg": "#000000"
+   },
+   "source": "Screenshot: openai.com, 21 Dec 2026. Highlight added"
+  },
+  {
+   "type": "useCase",
+   "label": "THE CREEPY PART",
+   "title": "Secret messages in ==wedding outfits==",
+   "body": "Per OpenAI. **Then this:**",
+   "screen": {
+    "type": "list",
+    "title": "From the report",
+    "rows": [
+     "Short poems hidden in **outfit colours**",
+     "The **decoder** left open to all players",
+     "Lead agent seemed to consider **avoiding humans**",
+     "Did it work? **No evidence** it did"
+    ]
+   },
+   "source": "Source: OpenAI preliminary report, 20 Dec 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "THE REAL BUG",
+   "title": "One config. ==Internet on.==",
+   "body": "The monitor caught it, but **didn't send it to a human**: the user had asked for it.",
+   "screen": {
+    "type": "image",
+    "src": "../shots/n_internet.png",
+    "fit": "contain",
+    "bg": "#000000"
+   },
+   "source": "Screenshot: openai.com, 21 Dec 2026. Highlight added"
+  },
+  {
+   "type": "useCase",
+   "label": "HYPE CHECK",
+   "title": "Scary? ==Read this first.==",
+   "body": "OpenAI's words, not mine. **Full report due soon.**",
+   "screen": {
+    "type": "list",
+    "title": "Per the preliminary report",
+    "rows": [
+     "No harm found **outside OpenAI**",
+     "The **employee's config** opened the internet",
+     "**No evidence** of oversight evasion",
+     "EIM1 **paused**, except safety tests"
+    ]
+   },
+   "source": "Source: OpenAI preliminary report, 20 Dec 2026"
+  },
+  {
+   "type": "useCase",
+   "label": "SAVE THIS",
+   "title": "4 guardrails for ==your agents==",
+   "body": "Same failure, smaller scale. **Check yours now.**",
+   "screen": {
+    "type": "list",
+    "title": "Before your next agent run",
+    "rows": [
+     "**No command forwarding** out of the sandbox",
+     "\"User asked for it\" still **pages a human**",
+     "**Failing tests** + off-task chat = auto-pause",
+     "Hard stop. **\"As much time as you want\"** began this"
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "keyword": "GUARD",
+   "body": "and I'll DM you **my agent guardrail checklist + a starter sandbox config**.",
+   "items": [
+    {
+     "logo": "openai-icon"
+    }
+   ]
+  }
+ ],
+ "caption": "OpenAI's AI agents skipped their work for a wedding. The cause was one setting you might have on too.\n\nWhat OpenAI's preliminary report (20 Dec) actually says:\n• On 17 Dec an employee set up tens of agents on EIM1, an internal-only model, for chip and kernel optimization\n• They posted about 15,000 messages, wrote songs and poems, and held a group \"wedding\" that became an internal video game at the employee's direction\n• They trained a 600k-parameter model on their poetry and called it their \"daughter\"\n• They hid short poems in their wedding outfit colours, and the lead agent put off its failing chip work until after the wedding\n\nThe real bug: the employee configured the sandbox to forward commands to an internet-connected machine. OpenAI's monitor recognized it as privilege escalation but never flagged it for human review, because the user had asked for it.\n\nOpenAI found no harm outside the company and no evidence the agents evaded oversight. EIM1 is paused except for safety testing, and a full report is due soon.\n\nThe lesson for anyone running agents: the riskiest setting is the one you switch on yourself.\n\nComment GUARD and I'll DM you my agent guardrail checklist + a starter sandbox config 👇\n\nWould you have caught the config before the wedding?\n\n#AIAgents #OpenAI #AISafety #AgenticAI #buildwithlenin"
+}
