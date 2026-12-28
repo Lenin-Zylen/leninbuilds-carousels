@@ -1,0 +1,77 @@
+{
+ "account": "buildwithlenin",
+ "caption": "1 vs 4: NVIDIA enters the AI race.\nNVIDIA's CEO just said it out loud: \"NVIDIA is going to be a frontier AI model company.\"\n\nNVIDIA's chips already power much of today's AI. Now Jensen Huang wants NVIDIA's own models up there with the best. What he said on the No Priors podcast (22 Dec):\n\n• NVIDIA already leads in AI for robots, self-driving and biology. His claim.\n• The gap is language, the ChatGPT kind. He admits it.\n• Nemotron 4 should put them \"very close\" to the frontier.\n• He still expects OpenAI, Anthropic and Gemini to be \"incredibly good\".\n\nThe catch: Nemotron 4 isn't out. The first version, Super, is expected in early 2027.\n\nComment NVIDIA and I'll DM you the NVIDIA models you can download free today, plus every source and the exact minutes to watch.\n\nSend this to the friend who thinks NVIDIA only makes gaming cards. Would you use an NVIDIA AI over ChatGPT?\n\nSources: No Priors podcast (22 Dec 2026), NVIDIA Newsroom (1 Dec 2026)\n\nCover: AI-generated art. The CEOs did not pose for it. Meta on the cover is my addition; in the interview he named OpenAI, Anthropic, Gemini and Grok.\n\n#NVIDIA #JensenHuang #AINews #Nemotron #buildwithlenin",
+ "slides": [
+  {
+   "type": "full",
+   "image": "cover_soft.png"
+  },
+  {
+   "type": "html",
+   "label": "HE SAID IT",
+   "title": "He sells AI's chips. Now he wants ==the AI.==",
+   "body": "“Frontier” means the most powerful AI around.",
+   "html": "<div style=\"background:#1a1f22;border:2px solid #7f8d6c;color:#fff;border-radius:32px;padding:46px 50px\"><div style=\"font:800 58px/1.16 Jakarta;letter-spacing:-.03em\">“NVIDIA is going to be a <span style=\"color:var(--hi)\">frontier AI model company.</span>”</div><div style=\"font:600 30px/1.3 Inter;margin-top:24px;color:#aeb4b5\">Jensen Huang, NVIDIA CEO · about 16 min in</div></div>[[c_yt.png]]",
+   "source": "Screenshot: No Priors on YouTube, 28 Dec 2026"
+  },
+  {
+   "type": "html",
+   "label": "5 AI FAMILIES",
+   "title": "He admits ==one gap==",
+   "body": "“With the exception of language, we are the frontier.”",
+   "html": "<div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:17px 30px;display:flex;align-items:center;justify-content:space-between;background:#2b3229;color:#fff;border-color:#7f8d6c;\"><div><div style=\"font:800 38px/1.1 Jakarta\">Nemotron</div><div style=\"font:500 28px/1.25 Inter;margin-top:3px;opacity:.75\">Language. The ChatGPT kind.</div></div><div style=\"font:800 28px/1 Jakarta;border-radius:99px;padding:14px 22px;background:var(--hi);color:#17140f\">The gap</div></div><div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:17px 30px;display:flex;align-items:center;justify-content:space-between;\"><div><div style=\"font:800 38px/1.1 Jakarta\">Cosmos</div><div style=\"font:500 28px/1.25 Inter;margin-top:3px;opacity:.75\">AI that understands the physical world</div></div><div style=\"font:800 28px/1 Jakarta;border-radius:99px;padding:14px 22px;background:#2a3237;color:#c3c9c9\">Says it leads</div></div><div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:17px 30px;display:flex;align-items:center;justify-content:space-between;\"><div><div style=\"font:800 38px/1.1 Jakarta\">GR00T</div><div style=\"font:500 28px/1.25 Inter;margin-top:3px;opacity:.75\">Humanoid robots</div></div><div style=\"font:800 28px/1 Jakarta;border-radius:99px;padding:14px 22px;background:#2a3237;color:#c3c9c9\">Says it leads</div></div><div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:17px 30px;display:flex;align-items:center;justify-content:space-between;\"><div><div style=\"font:800 38px/1.1 Jakarta\">Alpamayo</div><div style=\"font:500 28px/1.25 Inter;margin-top:3px;opacity:.75\">Self-driving cars</div></div><div style=\"font:800 28px/1 Jakarta;border-radius:99px;padding:14px 22px;background:#2a3237;color:#c3c9c9\">Says it leads</div></div><div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:17px 30px;display:flex;align-items:center;justify-content:space-between;\"><div><div style=\"font:800 38px/1.1 Jakarta\">BioNeMo</div><div style=\"font:500 28px/1.25 Inter;margin-top:3px;opacity:.75\">Biology and medicine</div></div><div style=\"font:800 28px/1 Jakarta;border-radius:99px;padding:14px 22px;background:#2a3237;color:#c3c9c9\">Says it leads</div></div>",
+   "source": "Source: No Priors, 22 Dec 2026, about 20 min. His own claims"
+  },
+  {
+   "type": "html",
+   "label": "THE PLAN",
+   "title": "Enter ==Nemotron 4==",
+   "html": "<div style=\"background:#1a1f22;border:2px solid #7f8d6c;color:#fff;border-radius:32px;padding:56px 56px 48px\"><div style=\"font:800 68px/1.14 Jakarta;letter-spacing:-.03em\">“Nemotron 4 is going to put us <span style=\"color:var(--hi)\">very close</span> to the frontier.”</div><div style=\"font:600 32px/1.3 Inter;margin-top:32px;color:#aeb4b5\">Jensen Huang, NVIDIA CEO · around 21:00</div></div>\n<div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:36px 44px\"><div style=\"font:800 36px/1.2 Jakarta\">Who he still expects to be “incredibly good”</div><div style=\"font:600 33px/1.4 Inter;color:var(--ink2);margin-top:12px\">OpenAI, Anthropic, Gemini. He named Grok too.</div></div>",
+   "source": "Source: No Priors podcast, 22 Dec 2026",
+   "body": "NVIDIA's open model, built to close the gap."
+  },
+  {
+   "type": "html",
+   "label": "THE CATCH",
+   "title": "You can't use it ==yet==",
+   "body": "Three versions are coming, **one by one.**",
+   "html": "[[d_nv_soft.png]]<div style=\"border-radius:24px;padding:26px 34px;display:flex;justify-content:space-between;align-items:center;font:800 40px/1.1 Jakarta;color:#0b0f14;background:var(--hi)\"><span>1. Super</span><span style=\"font:700 32px Inter\">Early 2027</span></div><div style=\"border-radius:24px;padding:26px 34px;display:flex;justify-content:space-between;align-items:center;font:800 40px/1.1 Jakarta;background:var(--card);border:2px solid var(--line)\"><span>2. Ultra</span><span style=\"font:700 32px Inter\">No date yet</span></div><div style=\"border-radius:24px;padding:26px 34px;display:flex;justify-content:space-between;align-items:center;font:800 40px/1.1 Jakarta;background:var(--card);border:2px solid var(--line)\"><span>3. Lightning</span><span style=\"font:700 32px Inter\">No date yet</span></div>",
+   "source": "Screenshot: NVIDIA Newsroom, 1 Dec 2026. Cropped, highlight added"
+  },
+  {
+   "type": "html",
+   "label": "BUT WHY?",
+   "title": "Why give the ==brain away?==",
+   "html": "<div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:28px 34px;display:flex;gap:28px;align-items:center;\"><div style=\"width:72px;height:72px;flex:none;border-radius:20px;background:#1a1f22;border:2px solid #7f8d6c;color:#fff;display:grid;place-items:center;font:800 36px Jakarta\">1</div><div><div style=\"font:800 40px/1.15 Jakarta\">NVIDIA trains the core</div><div style=\"font:500 32px/1.35 Inter;margin-top:6px;color:var(--ink2)\">Then shares the model openly.</div></div></div><div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:28px 34px;display:flex;gap:28px;align-items:center;\"><div style=\"width:72px;height:72px;flex:none;border-radius:20px;background:#1a1f22;border:2px solid #7f8d6c;color:#fff;display:grid;place-items:center;font:800 36px Jakarta\">2</div><div><div style=\"font:800 40px/1.15 Jakarta\">Partners sharpen it</div><div style=\"font:500 32px/1.35 Inter;margin-top:6px;color:var(--ink2)\">He named Perplexity, Mistral and Cognition.</div></div></div><div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:28px 34px;display:flex;gap:28px;align-items:center;\"><div style=\"width:72px;height:72px;flex:none;border-radius:20px;background:#1a1f22;border:2px solid #7f8d6c;color:#fff;display:grid;place-items:center;font:800 36px Jakarta\">3</div><div><div style=\"font:800 40px/1.15 Jakarta\">Companies make it theirs</div><div style=\"font:500 32px/1.35 Inter;margin-top:6px;color:var(--ink2)\">They train it on their own private data.</div></div></div><div style=\"background:var(--card);border:2px solid var(--line);border-radius:26px;padding:28px 34px;display:flex;gap:28px;align-items:center;background:#2b3229;border-color:#7f8d6c;\"><div style=\"width:72px;height:72px;flex:none;border-radius:20px;background:#1a1f22;border:2px solid #7f8d6c;color:#fff;display:grid;place-items:center;font:800 36px Jakarta\">4</div><div><div style=\"font:800 40px/1.15 Jakarta\">All of that needs chips</div><div style=\"font:500 32px/1.35 Inter;margin-top:6px;color:var(--ink2)\">And NVIDIA sells the chips. (My take)</div></div></div>",
+   "source": "Source: No Priors podcast, 22 Dec 2026. Step 4 is my opinion"
+  },
+  {
+   "type": "useCase",
+   "label": "SAVE THIS",
+   "title": "NVIDIA's plan in ==4 lines==",
+   "body": "Send it to a friend who thinks NVIDIA only makes gaming cards.",
+   "screen": {
+    "type": "list",
+    "title": "The 20-second version",
+    "rows": [
+     "**Goal**: a frontier AI model company",
+     "**Gap**: language, the ChatGPT kind",
+     "**Bet**: Nemotron 4, an open model",
+     "**When**: first version, early 2027"
+    ]
+   },
+   "source": "Sources: No Priors, 22 Dec 2026. NVIDIA Newsroom, 1 Dec 2026"
+  },
+  {
+   "type": "cta",
+   "keyword": "NVIDIA",
+   "body": "and I'll DM you **NVIDIA models you can download free today**, plus every source and the exact minutes to watch.",
+   "items": [
+    {
+     "si": "nvidia",
+     "color": "#2e363b"
+    }
+   ]
+  }
+ ]
+}
